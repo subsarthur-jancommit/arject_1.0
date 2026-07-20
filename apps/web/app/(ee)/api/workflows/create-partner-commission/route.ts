@@ -689,7 +689,7 @@ async function stepRunSideEffects(
         isFirstCommission,
       }),
 
-    // Execute Dub workflows
+    // Execute Arject workflows
     shouldTriggerWorkflow &&
       executeWorkflows({
         trigger: "partnerMetricsUpdated",

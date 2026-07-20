@@ -40,7 +40,7 @@ function AdvancedUpsellModal({
           title:
             "Send payouts to your partners with 1-click (or automate it completely) – all across the world.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/partner-payouts",
+          href: "https://arject.co/help/article/partner-payouts",
         },
       },
       {
@@ -50,7 +50,7 @@ function AdvancedUpsellModal({
           title:
             "Create dynamic click, lead, or sale-based rewards with country and product-specific modifiers.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/partner-rewards",
+          href: "https://arject.co/help/article/partner-rewards",
         },
       },
       {
@@ -58,7 +58,7 @@ function AdvancedUpsellModal({
         text: "Partner referral rewards",
         tooltip: {
           title:
-            "[Reward partners for referring other partners](https://dub.co/help/article/partner-referrals) to your program.",
+            "[Reward partners for referring other partners](https://arject.co/help/article/partner-referrals) to your program.",
         },
       },
       {
@@ -68,7 +68,7 @@ function AdvancedUpsellModal({
           title:
             "Create an embedded referral dashboard directly in your app in just a few lines of code.",
           cta: "Learn more.",
-          href: "https://dub.co/docs/partners/embedded-referrals",
+          href: "https://arject.co/docs/partners/embedded-referrals",
         },
       },
       {
@@ -76,7 +76,7 @@ function AdvancedUpsellModal({
         text: "Email campaigns + Messaging center",
         tooltip: {
           title:
-            "Send [marketing/transactional emails](https://dub.co/help/article/email-campaigns) and communicate with your partners using our [messaging center](https://dub.co/help/article/messaging-partners).",
+            "Send [marketing/transactional emails](https://arject.co/help/article/email-campaigns) and communicate with your partners using our [messaging center](https://arject.co/help/article/messaging-partners).",
         },
       },
       {
@@ -84,7 +84,7 @@ function AdvancedUpsellModal({
         text: "Social metrics bounties",
         tooltip: {
           title:
-            "[Reward partners for creating viral content](https://dub.co/help/article/program-bounties#social-metrics) – with support for variable bonuses and earnings limits.",
+            "[Reward partners for creating viral content](https://arject.co/help/article/program-bounties#social-metrics) – with support for variable bonuses and earnings limits.",
         },
       },
       {
@@ -94,7 +94,7 @@ function AdvancedUpsellModal({
           title:
             "Safeguard your partner program by automatically flagging, reviewing, and resolving suspicious activity.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/risk-monitoring",
+          href: "https://arject.co/help/article/risk-monitoring",
         },
       },
       {
@@ -102,7 +102,7 @@ function AdvancedUpsellModal({
         text: "Unlimited partner groups & tags",
         tooltip: {
           title:
-            "Create unlimited [partner groups](https://dub.co/help/article/partner-groups) and [tags](https://dub.co/help/article/partner-tags) to segment partners by rewards, discounts, performance, location, and more.",
+            "Create unlimited [partner groups](https://arject.co/help/article/partner-groups) and [tags](https://arject.co/help/article/partner-tags) to segment partners by rewards, discounts, performance, location, and more.",
         },
       },
     ],

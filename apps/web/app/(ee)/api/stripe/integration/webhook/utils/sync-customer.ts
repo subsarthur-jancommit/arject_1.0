@@ -301,7 +301,7 @@ export async function syncCustomer(
   );
 
   return {
-    response: `New Dub customer created: ${customer.id}. Lead event recorded: ${leadData.event_id}`,
+    response: `New Arject customer created: ${customer.id}. Lead event recorded: ${leadData.event_id}`,
     workspaceId: workspace.id,
   };
 }
@@ -324,12 +324,12 @@ async function updateStripeCustomer({
     });
 
     return {
-      response: `Dub customer with ID ${customerId} updated.`,
+      response: `Arject customer with ID ${customerId} updated.`,
       workspaceId,
     };
   } catch (error) {
     return {
-      response: `Error updating Dub customer with ID ${customerId}: ${error}`,
+      response: `Error updating Arject customer with ID ${customerId}: ${error}`,
       workspaceId,
     };
   }

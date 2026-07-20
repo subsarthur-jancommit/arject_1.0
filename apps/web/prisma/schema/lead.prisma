@@ -29,5 +29,5 @@ model SubmittedLead {
   @@index([programId, partnerId])
   @@index(partnerId)
   @@index(customerId)
-  @@fulltext([email, name])
+  // @@fulltext([email, name])
 }

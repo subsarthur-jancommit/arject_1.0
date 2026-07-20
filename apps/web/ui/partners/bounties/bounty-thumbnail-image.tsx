@@ -12,11 +12,11 @@ export function BountyThumbnailImage({
     <img
       {...(bounty.type === "performance"
         ? {
-            src: "https://assets.dub.co/icons/trophy.webp",
+            src: "https://assets.arject.co/icons/trophy.webp",
             alt: "Trophy thumbnail",
           }
         : {
-            src: "https://assets.dub.co/icons/heart.webp",
+            src: "https://assets.arject.co/icons/heart.webp",
             alt: "Heart thumbnail",
           })}
       className={cn("size-full object-contain", className)}

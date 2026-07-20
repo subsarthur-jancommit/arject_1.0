@@ -215,7 +215,7 @@ function UsageInner() {
                 )}
               >
                 {paymentFailedAt
-                  ? "Your last payment failed. Please update your payment method to continue using Dub."
+                  ? "Your last payment failed. Please update your payment method to continue using Arject."
                   : isTrial && trialEndsAt
                     ? null
                     : billingEnd
@@ -257,7 +257,7 @@ function UsageInner() {
                 }}
               />
             </DynamicTooltipWrapper>
-          ) : (warning || plan === "free") && plan !== "enterprise" ? (
+          ) : false ? (
             <Link href={`/${slug}/upgrade`}>
               <Button
                 text="Upgrade plan"

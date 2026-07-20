@@ -196,7 +196,7 @@ export const GET = withCron(async ({ rawBody }) => {
                 periodStart,
                 periodEnd,
                 amount: totalEarnings,
-                description: `Dub Partners payout${programName ? ` (${programName})` : ""}`,
+                description: `Arject Partners payout${programName ? ` (${programName})` : ""}`,
               },
             });
           }

@@ -127,7 +127,7 @@ export const GET = withCron(async () => {
   for (const invoice of invoices) {
     let { workspace } = groupedByWorkspace[invoice.workspaceId];
 
-    // If Acme workspace, use Dub workspace stripeId
+    // If Acme workspace, use Arject workspace stripeId
     if (workspace.id === ACME_WORKSPACE_ID) {
       const dubWorkspace = await prisma.project.findUniqueOrThrow({
         where: {
@@ -143,7 +143,7 @@ export const GET = withCron(async () => {
         stripeId: dubWorkspace.stripeId,
       };
 
-      console.log(`Using Dub workspace stripeId for Acme workspace domains...`);
+      console.log(`Using Arject workspace stripeId for Acme workspace domains...`);
     }
 
     if (!workspace.stripeId) {

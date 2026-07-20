@@ -151,7 +151,7 @@ function LinksList({
                   <CreateLinkButton />
                 </div>
               ),
-              learnMoreHref: "https://dub.co/help/article/how-to-create-link",
+              learnMoreHref: "https://arject.co/help/article/how-to-create-link",
               learnMoreClassName: "h-10",
             })}
           />

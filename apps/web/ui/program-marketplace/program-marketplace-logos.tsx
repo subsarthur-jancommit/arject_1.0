@@ -2,13 +2,13 @@ import { cn } from "@dub/utils";
 import type { CSSProperties } from "react";
 
 const PROGRAM_MARKETPLACE_LOGOS_URL =
-  "https://assets.dub.co/misc/program-marketplace-logos.png";
+  "https://assets.arject.co/misc/program-marketplace-logos.png";
 
 // x, y, rotation, size, z (/shadow)
 const LOGOS = [
   // Perplexity
   { x: 0, y: 16, r: 22, s: 1 },
-  // Dub
+  // Arject
   { x: 23, y: 0, r: -7, s: 0.7 },
   // Tella
   { x: 44, y: 24, r: 13, s: 0.8 },

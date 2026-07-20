@@ -313,7 +313,7 @@ export const createLinkBodySchema = z.object({
     .max(190)
     .optional()
     .describe(
-      "The domain of the short link (without protocol). If not provided, the primary domain for the workspace will be used (or `dub.sh` if the workspace has no domains).",
+      "The domain of the short link (without protocol). If not provided, the primary domain for the workspace will be used (or `arject.co` if the workspace has no domains).",
     ),
   key: z
     .string()
@@ -580,7 +580,7 @@ export const LinkSchema = z
     domain: z
       .string()
       .describe(
-        "The domain of the short link. If not provided, the primary domain for the workspace will be used (or `dub.sh` if the workspace has no domains).",
+        "The domain of the short link. If not provided, the primary domain for the workspace will be used (or `arject.co` if the workspace has no domains).",
       ),
     key: z
       .string()
@@ -710,12 +710,12 @@ export const LinkSchema = z
     shortLink: z
       .url()
       .describe(
-        "The full URL of the short link, including the https protocol (e.g. `https://dub.sh/try`).",
+        "The full URL of the short link, including the https protocol (e.g. `https://arject.co/try`).",
       ),
     qrCode: z
       .url()
       .describe(
-        "The full URL of the QR code for the short link (e.g. `https://api.dub.co/qr?url=https://dub.sh/try`).",
+        "The full URL of the QR code for the short link (e.g. `https://api.arject.co/qr?url=https://arject.co/try`).",
       ),
     utm_source: z
       .string()
@@ -824,7 +824,7 @@ export const getLinkInfoQuerySchema = domainKeySchema.partial().extend({
     .meta({ example: "123456" }),
 });
 
-// Only Dub UI uses the following query parameters
+// Only Arject UI uses the following query parameters
 export const getLinksQuerySchemaExtended = getLinksQuerySchemaBase.extend({
   sortBy: linksSortBy,
   includeUser: booleanQuerySchema.default(false),

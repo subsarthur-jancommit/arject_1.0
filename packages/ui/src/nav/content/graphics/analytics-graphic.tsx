@@ -19,9 +19,9 @@ const data = {
 
 const CUSTOMER = {
   name: "Danielle Wilson",
-  email: "danielle@dub.co",
+  email: "danielle@arject.co",
   avatarIndex: 8,
-  origin: "dub.sh",
+  origin: "arject.co",
   country: "US",
   details: {
     "Lifetime value": "$12.5k",
@@ -99,7 +99,7 @@ export function AnalyticsGraphic({ className }: { className?: string }) {
                   className="bg-bg-emphasis size-11 rounded-full"
                   style={{
                     backgroundImage:
-                      "url(https://assets.dub.co/home/people.png)",
+                      "url(https://assets.arject.co/home/people.png)",
                     backgroundSize: "3600%", // 36 images
                     backgroundPositionX: CUSTOMER.avatarIndex * 100 + "%",
                   }}

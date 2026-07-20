@@ -26,7 +26,7 @@ export const DEFAULT_LINK_PROPS: any = {
 export const GOOGLE_FAVICON_URL =
   "https://www.google.com/s2/favicons?sz=64&domain_url=";
 
-export const OG_AVATAR_URL = "https://api.dub.co/og/avatar/";
+export const OG_AVATAR_URL = "https://api.arject.co/og/avatar/";
 
 export const DEFAULT_PAGINATION_LIMIT = 100;
 

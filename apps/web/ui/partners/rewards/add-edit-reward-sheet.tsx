@@ -814,7 +814,7 @@ function RewardSheetContent({
                     />
                   ) : showAdvancedUpsell ? (
                     <TooltipContent
-                      title="[Advanced reward structures](https://dub.co/help/article/partner-rewards#adding-reward-conditions) are only available on the Advanced plan and above."
+                      title="[Advanced reward structures](https://arject.co/help/article/partner-rewards#adding-reward-conditions) are only available on the Advanced plan and above."
                       cta="Upgrade to Advanced"
                       href={`/${workspaceSlug}/upgrade?plan=advanced&showAdvancedUpsellModal=true`}
                       target="_blank"

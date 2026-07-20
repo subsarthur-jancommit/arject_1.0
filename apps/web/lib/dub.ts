@@ -2,7 +2,7 @@ import { Dub } from "dub";
 
 export const dub = new Dub();
 
-// fetch Dub customer using their external ID (ID in our database)
+// fetch Arject customer using their external ID (ID in our database)
 export const getDubCustomer = async (userId: string) => {
   try {
     const { result: customers } = await dub.customers.list({

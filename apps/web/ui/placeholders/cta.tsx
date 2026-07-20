@@ -11,28 +11,28 @@ import Logos from "./logos";
 const RATINGS = [
   {
     name: "G2",
-    logo: "https://assets.dub.co/companies/g2.svg",
+    logo: "https://assets.arject.co/companies/g2.svg",
     stars: 5,
     href: "https://www.g2.com/products/dub/reviews",
   },
   {
     name: "Product Hunt",
-    logo: "https://assets.dub.co/companies/product-hunt-logo.svg",
+    logo: "https://assets.arject.co/companies/product-hunt-logo.svg",
     stars: 5,
     href: "https://www.producthunt.com/products/dub",
   },
   {
     name: "Trustpilot",
-    logo: "https://assets.dub.co/companies/trustpilot.svg",
+    logo: "https://assets.arject.co/companies/trustpilot.svg",
     stars: 4.5,
-    href: "https://www.trustpilot.com/review/dub.co",
+    href: "https://www.trustpilot.com/review/arject.co",
   },
 ];
 
 export function CTA({
   utmParams,
   title = "Supercharge your marketing efforts",
-  subtitle = "See why Dub is the link management platform of choice for modern marketing teams.",
+  subtitle = "See why Arject is the link management platform of choice for modern marketing teams.",
   className,
 }: {
   utmParams?: Partial<Record<(typeof UTMTags)[number], string>>;
@@ -102,7 +102,7 @@ export function CTA({
       </div>
 
       <div className="relative mx-auto mt-10 flex max-w-fit space-x-4">
-        <ButtonLink variant="primary" href="https://app.dub.co/register">
+        <ButtonLink variant="primary" href="https://app.arject.co/register">
           Start for free
         </ButtonLink>
         <ButtonLink

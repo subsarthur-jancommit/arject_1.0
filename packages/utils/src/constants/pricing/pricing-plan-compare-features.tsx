@@ -34,7 +34,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
 }[] = [
   {
     category: "Links",
-    href: "https://dub.co/links",
+    href: "https://arject.co/links",
     features: [
       {
         text: ({ plan, planPeriod = "monthly" }) => (
@@ -68,7 +68,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
             tags
           </>
         ),
-        href: "https://dub.co/help/article/how-to-use-tags",
+        href: "https://arject.co/help/article/how-to-use-tags",
       },
       {
         check: {
@@ -88,11 +88,11 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
       },
       {
         text: "Custom QR codes",
-        href: "https://dub.co/help/article/custom-qr-codes",
+        href: "https://arject.co/help/article/custom-qr-codes",
       },
       {
         text: "UTM builder + templates",
-        href: "https://dub.co/help/article/how-to-create-utm-templates",
+        href: "https://arject.co/help/article/how-to-create-utm-templates",
       },
       {
         check: {
@@ -100,7 +100,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           default: true,
         },
         text: "Custom link previews",
-        href: "https://dub.co/help/article/custom-link-previews",
+        href: "https://arject.co/help/article/custom-link-previews",
       },
       {
         check: {
@@ -108,7 +108,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           default: true,
         },
         text: "Deep links",
-        href: "https://dub.co/docs/concepts/deep-links/quickstart",
+        href: "https://arject.co/docs/concepts/deep-links/quickstart",
       },
       {
         check: {
@@ -116,7 +116,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           default: true,
         },
         text: "Link cloaking",
-        href: "https://dub.co/help/article/link-cloaking",
+        href: "https://arject.co/help/article/link-cloaking",
       },
 
       {
@@ -125,7 +125,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           default: true,
         },
         text: "Link expiration",
-        href: "https://dub.co/help/article/link-expiration",
+        href: "https://arject.co/help/article/link-expiration",
       },
       {
         check: {
@@ -133,7 +133,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           default: true,
         },
         text: "Password protection",
-        href: "https://dub.co/help/article/password-protected-links",
+        href: "https://arject.co/help/article/password-protected-links",
       },
       {
         check: {
@@ -141,7 +141,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           default: true,
         },
         text: "Device targeting",
-        href: "https://dub.co/help/article/device-targeting",
+        href: "https://arject.co/help/article/device-targeting",
       },
       {
         check: {
@@ -149,7 +149,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           default: true,
         },
         text: "Geo targeting",
-        href: "https://dub.co/help/article/geo-targeting",
+        href: "https://arject.co/help/article/geo-targeting",
       },
       {
         check: {
@@ -163,7 +163,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
   },
   {
     category: "Partners",
-    href: "https://dub.co/partners",
+    href: "https://arject.co/partners",
     features: [
       {
         check: {
@@ -173,7 +173,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Automated global payouts",
-        href: "https://dub.co/help/article/partner-payouts",
+        href: "https://arject.co/help/article/partner-payouts",
       },
       {
         check: {
@@ -229,7 +229,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
               payout fees
             </>
           ),
-        href: "https://dub.co/help/article/partner-payouts#payout-fees-and-timing",
+        href: "https://arject.co/help/article/partner-payouts#payout-fees-and-timing",
       },
       {
         check: {
@@ -239,7 +239,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Tax compliance",
-        href: "https://dub.co/help/article/partner-payouts#tax-compliance",
+        href: "https://arject.co/help/article/partner-payouts#tax-compliance",
       },
       {
         check: {
@@ -257,7 +257,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
               partner rewards
             </>
           ),
-        href: "https://dub.co/help/article/partner-rewards",
+        href: "https://arject.co/help/article/partner-rewards",
       },
       {
         check: {
@@ -267,7 +267,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Dual-sided incentives",
-        href: "https://dub.co/help/article/dual-sided-incentives",
+        href: "https://arject.co/help/article/dual-sided-incentives",
       },
       {
         check: {
@@ -277,7 +277,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "AI landing page generator",
-        href: "https://dub.co/help/article/program-landing-page",
+        href: "https://arject.co/help/article/program-landing-page",
       },
       {
         check: {
@@ -298,7 +298,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
             partners
           </>
         ),
-        href: "https://dub.co/help/article/inviting-partners",
+        href: "https://arject.co/help/article/inviting-partners",
       },
       {
         check: {
@@ -319,7 +319,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
             partner groups
           </>
         ),
-        href: "https://dub.co/help/article/partner-groups",
+        href: "https://arject.co/help/article/partner-groups",
       },
       {
         check: {
@@ -340,7 +340,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
             partner tags
           </>
         ),
-        href: "https://dub.co/help/article/partner-groups",
+        href: "https://arject.co/help/article/partner-groups",
       },
       {
         check: {
@@ -349,7 +349,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Embedded referral dashboard",
-        href: "https://dub.co/docs/partners/embedded-referrals",
+        href: "https://arject.co/docs/partners/embedded-referrals",
       },
       {
         check: {
@@ -358,7 +358,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Partner referral rewards",
-        href: "https://dub.co/help/article/partner-referrals",
+        href: "https://arject.co/help/article/partner-referrals",
       },
       {
         check: {
@@ -367,7 +367,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Messaging center",
-        href: "https://dub.co/help/article/messaging-partners",
+        href: "https://arject.co/help/article/messaging-partners",
       },
       {
         check: {
@@ -376,7 +376,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Email campaigns",
-        href: "https://dub.co/help/article/email-campaigns",
+        href: "https://arject.co/help/article/email-campaigns",
       },
       {
         check: {
@@ -385,7 +385,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Social metrics bounties",
-        href: "https://dub.co/help/article/program-bounties#social-metrics",
+        href: "https://arject.co/help/article/program-bounties#social-metrics",
       },
       {
         check: {
@@ -394,7 +394,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Risk monitoring",
-        href: "https://dub.co/help/article/risk-monitoring",
+        href: "https://arject.co/help/article/risk-monitoring",
       },
       {
         check: {
@@ -407,11 +407,11 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
   },
   {
     category: "Analytics",
-    href: "https://dub.co/analytics",
+    href: "https://arject.co/analytics",
     features: [
       {
         text: "Advanced analytics",
-        href: "https://dub.co/help/article/dub-analytics",
+        href: "https://arject.co/help/article/dub-analytics",
       },
       {
         text: ({ plan, planPeriod = "monthly" }) => (
@@ -433,7 +433,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
             })}
           </>
         ),
-        href: "https://dub.co/help/article/dub-analytics-limits",
+        href: "https://arject.co/help/article/dub-analytics-limits",
       },
       {
         text: ({ plan }) => (
@@ -450,7 +450,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Conversion tracking",
-        href: "https://dub.co/help/article/dub-conversions",
+        href: "https://arject.co/help/article/dub-conversions",
       },
       {
         check: {
@@ -460,7 +460,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Customer insights",
-        href: "https://dub.co/help/article/customer-insights",
+        href: "https://arject.co/help/article/customer-insights",
       },
       {
         check: {
@@ -470,13 +470,13 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Real-time events stream",
-        href: "https://dub.co/help/article/real-time-events-stream",
+        href: "https://arject.co/help/article/real-time-events-stream",
       },
     ],
   },
   {
     category: "Domains",
-    href: "https://dub.co/help/category/custom-domains",
+    href: "https://arject.co/help/category/custom-domains",
     features: [
       {
         text: ({ plan }) => (
@@ -503,21 +503,21 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
             Free <strong>.link</strong> domain
           </>
         ),
-        href: "https://dub.co/help/article/free-dot-link-domain",
+        href: "https://arject.co/help/article/free-dot-link-domain",
       },
     ],
   },
   {
     category: "API",
-    href: "https://dub.co/docs/api-reference/introduction",
+    href: "https://arject.co/docs/api-reference/introduction",
     features: [
       {
         text: "API Access",
-        href: "https://dub.co/docs/api-reference/introduction",
+        href: "https://arject.co/docs/api-reference/introduction",
       },
       {
         text: "Native SDKs",
-        href: "https://dub.co/docs/sdks/overview",
+        href: "https://arject.co/docs/sdks/overview",
       },
       {
         text: ({ id, plan }) => (
@@ -539,13 +539,13 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Event webhooks",
-        href: "https://dub.co/docs/concepts/webhooks/introduction",
+        href: "https://arject.co/docs/concepts/webhooks/introduction",
       },
     ],
   },
   {
     category: "Workspace",
-    href: "https://dub.co/help/category/workspaces",
+    href: "https://arject.co/help/category/workspaces",
     features: [
       {
         text: ({ plan }) => (
@@ -568,7 +568,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "Role-based access control",
-        href: "https://dub.co/help/article/folders-rbac",
+        href: "https://arject.co/help/article/folders-rbac",
       },
       {
         check: {
@@ -576,7 +576,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
           enterprise: true,
         },
         text: "SAML/SSO",
-        href: "https://dub.co/help/category/saml-sso",
+        href: "https://arject.co/help/category/saml-sso",
       },
       {
         check: {
@@ -589,7 +589,7 @@ export const PRICING_PLAN_COMPARE_FEATURES: {
   },
   {
     category: "Support",
-    href: "https://dub.co/contact/support",
+    href: "https://arject.co/contact/support",
     features: [
       {
         text: ({ id }) =>

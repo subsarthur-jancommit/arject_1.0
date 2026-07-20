@@ -69,7 +69,7 @@ export function ProgramLinkConfiguration({
           value={url || ""}
           onChange={(e) => onUrlChange(e.target.value)}
           type="url"
-          placeholder="https://dub.co"
+          placeholder="https://arject.co"
           className="max-w-full"
         />
         <p className="text-xs font-normal text-neutral-500">
@@ -192,7 +192,7 @@ function DomainOnboarding({ domain, onDomainChange }: DomainProps) {
             onSelect: () => setShowSubdomainModal(true),
           }
         : {
-            icon: "https://assets.dub.co/icons/crown.webp",
+            icon: "https://assets.arject.co/icons/crown.webp",
             title: "Claim a free .link domain",
             badge: "No setup",
             badgeClassName: "bg-green-100 text-green-800",
@@ -239,7 +239,7 @@ function DomainOnboarding({ domain, onDomainChange }: DomainProps) {
             <label className="block text-sm font-medium text-neutral-800">
               Program domain
             </label>
-            <InfoTooltip content="A connected domain or sub-domain is required to create a program. [Learn more](https://dub.co/help/article/choosing-a-custom-domain)" />
+            <InfoTooltip content="A connected domain or sub-domain is required to create a program. [Learn more](https://arject.co/help/article/choosing-a-custom-domain)" />
           </div>
           {state === "select" && (
             <button

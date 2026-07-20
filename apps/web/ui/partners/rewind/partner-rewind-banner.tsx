@@ -51,7 +51,7 @@ export function PartnerRewindBanner() {
                   <div className="relative h-24 w-40 shrink-0 sm:h-full sm:w-16">
                     <div className="absolute left-2 right-0 top-1/2 h-full -translate-y-1/2 sm:h-24 sm:rotate-[-4deg]">
                       <img
-                        src="https://assets.dub.co/misc/partner-rewind-2025/revenue.png"
+                        src="https://assets.arject.co/misc/partner-rewind-2025/revenue.png"
                         alt=""
                         className="size-full object-contain object-left"
                       />
@@ -61,13 +61,13 @@ export function PartnerRewindBanner() {
 
                 <p
                   className="text-content-subtle sm:@[1000px]/page:text-base flex min-w-0 flex-col px-3 text-base sm:block sm:truncate sm:px-0 sm:text-sm"
-                  title="Your Dub Partner Rewind &rsquo;25 is ready. See how you performed this year on Dub Partners!"
+                  title="Your Arject Partner Rewind &rsquo;25 is ready. See how you performed this year on Arject Partners!"
                 >
                   <span className="text-content-emphasis font-semibold">
-                    Your Dub Partner Rewind &rsquo;25 is ready.
+                    Your Arject Partner Rewind &rsquo;25 is ready.
                   </span>{" "}
                   <span className="font-medium">
-                    See how you performed this year on Dub Partners!
+                    See how you performed this year on Arject Partners!
                   </span>
                 </p>
               </div>

@@ -143,14 +143,14 @@ export async function createManualCommissions(args: CreateCommissionsArgs) {
       if (!workspace.stripeConnectId) {
         throw new DubApiError({
           code: "bad_request",
-          message: `Your workspace isn't connected to Stripe yet. Please install the Stripe integration to continue: https://app.dub.co/${workspace.slug}/settings/integrations/stripe`,
+          message: `Your workspace isn't connected to Stripe yet. Please install the Stripe integration to continue: https://app.arject.co/${workspace.slug}/settings/integrations/stripe`,
         });
       }
 
       if (targetCustomer && !targetCustomer.stripeCustomerId) {
         throw new DubApiError({
           code: "bad_request",
-          message: `Customer ${targetCustomer.id} does not have a Stripe Customer ID configured. Please update the customer record at https://app.dub.co/${workspace.slug}/program/customers/${targetCustomer.id}`,
+          message: `Customer ${targetCustomer.id} does not have a Stripe Customer ID configured. Please update the customer record at https://app.arject.co/${workspace.slug}/program/customers/${targetCustomer.id}`,
         });
       }
     }
@@ -430,7 +430,7 @@ async function recordEvents(args: RecordEventsArgs) {
       programId,
     });
 
-    // Filter out invoices that are already associated with a commission on Dub
+    // Filter out invoices that are already associated with a commission on Arject
     stripeCustomerInvoices = stripeCustomerInvoices.filter(
       (invoice) => !invoice.dubCommissionId,
     );

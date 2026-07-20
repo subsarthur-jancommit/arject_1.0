@@ -104,7 +104,7 @@ export const GET = withPartnerProfile(async ({ partner, searchParams }) => {
               tw={cn("mt-5 flex items-center", !percentileLabel && "opacity-0")}
             >
               <img
-                src="https://assets.dub.co/misc/partner-rewind-2025/top-medallion.jpg"
+                src="https://assets.arject.co/misc/partner-rewind-2025/top-medallion.jpg"
                 tw="w-6 h-6 mr-2.5"
               />
               <span tw="text-neutral-900 text-base font-semibold">
@@ -118,7 +118,7 @@ export const GET = withPartnerProfile(async ({ partner, searchParams }) => {
               tw="text-neutral-900 max-w-[180px] text-3xl leading-8 font-bold"
               style={{ fontFamily: "Inter" }}
             >
-              Dub Partner Rewind &rsquo;25
+              Arject Partner Rewind &rsquo;25
             </span>
 
             <img
@@ -128,7 +128,7 @@ export const GET = withPartnerProfile(async ({ partner, searchParams }) => {
           </div>
         </div>
 
-        <img src="https://assets.dub.co/wordmark.svg" tw="h-16 mb-18" />
+        <img src="https://assets.arject.co/wordmark.svg" tw="h-16 mb-18" />
       </div>
     ),
     {

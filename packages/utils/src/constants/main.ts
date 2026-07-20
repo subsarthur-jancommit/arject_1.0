@@ -1,31 +1,31 @@
-export const SHORT_DOMAIN = "dub.sh";
+export const SHORT_DOMAIN = "arject.co";
 
 export const APP_HOSTNAMES = new Set([
-  "app.dub.co",
-  "preview.dub.co",
+  "app.arject.co",
+  "preview.arject.co",
   "localhost:8888",
   "localhost",
 ]);
 
 export const APP_DOMAIN =
   process.env.NEXT_PUBLIC_VERCEL_ENV === "production"
-    ? "https://app.dub.co"
+    ? "https://app.arject.co"
     : process.env.NEXT_PUBLIC_VERCEL_ENV === "preview"
-      ? "https://preview.dub.co"
+      ? "https://preview.arject.co"
       : "http://localhost:8888";
 
 export const APP_DOMAIN_WITH_NGROK =
   process.env.NEXT_PUBLIC_VERCEL_ENV === "production"
-    ? "https://app.dub.co"
+    ? "https://app.arject.co"
     : process.env.NEXT_PUBLIC_VERCEL_ENV === "preview"
       ? process.env.VERCEL_URL
         ? `https://${process.env.VERCEL_URL}`
-        : "https://preview.dub.co"
+        : "https://preview.arject.co"
       : process.env.NEXT_PUBLIC_NGROK_URL || "http://localhost:8888";
 
 export const API_HOSTNAMES = new Set([
-  "api.dub.co",
-  "api-staging.dub.co",
+  "api.arject.co",
+  "api-staging.arject.co",
   `api.${SHORT_DOMAIN}`,
   "api.localhost:8888",
   "api.localhost",
@@ -33,43 +33,43 @@ export const API_HOSTNAMES = new Set([
 
 export const API_DOMAIN =
   process.env.NEXT_PUBLIC_VERCEL_ENV === "production"
-    ? "https://api.dub.co"
+    ? "https://api.arject.co"
     : process.env.NEXT_PUBLIC_VERCEL_ENV === "preview"
-      ? "https://api-staging.dub.co"
+      ? "https://api-staging.arject.co"
       : "http://api.localhost:8888";
 
 export const ADMIN_HOSTNAMES = new Set([
-  "admin.dub.co",
+  "admin.arject.co",
   "admin.localhost:8888",
   "admin.localhost",
 ]);
 
 export const PARTNERS_HOSTNAMES = new Set([
-  "partners.dub.co",
-  "partners-staging.dub.co",
+  "partners.arject.co",
+  "partners-staging.arject.co",
   "partners.localhost:8888",
   "partners.localhost",
 ]);
 
 export const PARTNERS_DOMAIN =
   process.env.NEXT_PUBLIC_VERCEL_ENV === "production"
-    ? "https://partners.dub.co"
+    ? "https://partners.arject.co"
     : process.env.NEXT_PUBLIC_VERCEL_ENV === "preview"
-      ? "https://partners-staging.dub.co"
+      ? "https://partners-staging.arject.co"
       : "http://partners.localhost:8888";
 
 export const PARTNERS_DOMAIN_WITH_NGROK =
   process.env.NEXT_PUBLIC_VERCEL_ENV === "production"
-    ? "https://partners.dub.co"
+    ? "https://partners.arject.co"
     : process.env.NEXT_PUBLIC_VERCEL_ENV === "preview"
-      ? "https://partners-staging.dub.co"
+      ? "https://partners-staging.arject.co"
       : process.env.NEXT_PUBLIC_NGROK_URL || "http://partners.localhost:8888";
 
-export const DUB_LOGO = "https://assets.dub.co/logo.png";
-export const DUB_LOGO_SQUARE = "https://assets.dub.co/logo-square.png";
-export const DUB_QR_LOGO = "https://assets.dub.co/logo.png";
-export const DUB_WORDMARK = "https://assets.dub.co/wordmark.png";
-export const DUB_THUMBNAIL = "https://assets.dub.co/thumbnail.jpg";
+export const DUB_LOGO = "https://assets.arject.co/logo.png";
+export const DUB_LOGO_SQUARE = "https://assets.arject.co/logo-square.png";
+export const DUB_QR_LOGO = "https://assets.arject.co/logo.png";
+export const DUB_WORDMARK = "https://assets.arject.co/wordmark.png";
+export const DUB_THUMBNAIL = "https://assets.arject.co/thumbnail.jpg";
 
 export const DUB_WORKSPACE_ID = "cl7pj5kq4006835rbjlt2ofka";
 export const ACME_WORKSPACE_ID = "clrei1gld0002vs9mzn93p8ik";

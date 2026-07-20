@@ -76,7 +76,7 @@ export const updateProgramAction = authActionClient
     });
 
     if (updatedProgram.termsUrl !== program.termsUrl) {
-      revalidatePath(`/partners.dub.co/${program.slug}/apply`);
+      revalidatePath(`/partners.arject.co/${program.slug}/apply`);
     }
 
     waitUntil(

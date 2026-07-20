@@ -83,7 +83,7 @@ const getPartnersStandards = (
       title:
         "Send payouts to your partners with 1-click (or automate it completely) – all across the world.",
       cta: "Learn more.",
-      href: "https://dub.co/help/article/partner-payouts",
+      href: "https://arject.co/help/article/partner-payouts",
     },
   },
 ];
@@ -104,7 +104,7 @@ export const getPricingPlanMainFeatures = (
             text: "Advanced link features",
             tooltip: {
               title:
-                "Supercharge your links with [custom link previews](https://dub.co/help/article/custom-link-previews), [device targeting](https://dub.co/help/article/device-targeting), [geo targeting](https://dub.co/help/article/geo-targeting), [link cloaking](https://dub.co/help/article/link-cloaking), [password protection](https://dub.co/help/article/password-protected-links), and more.",
+                "Supercharge your links with [custom link previews](https://arject.co/help/article/custom-link-previews), [device targeting](https://arject.co/help/article/device-targeting), [geo targeting](https://arject.co/help/article/geo-targeting), [link cloaking](https://arject.co/help/article/link-cloaking), [password protection](https://arject.co/help/article/password-protected-links), and more.",
             },
           },
           {
@@ -112,9 +112,9 @@ export const getPricingPlanMainFeatures = (
             text: "Free .link domain",
             tooltip: {
               title:
-                "Get a free .link custom domain for 1 year with any of Dub's paid plans.",
+                "Get a free .link custom domain for 1 year with any of Arject's paid plans.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/free-dot-link-domain",
+              href: "https://arject.co/help/article/free-dot-link-domain",
             },
           },
           {
@@ -122,9 +122,9 @@ export const getPricingPlanMainFeatures = (
             text: "Link folders",
             tooltip: {
               title:
-                "Organize and manage access to your links on Dub using folders.",
+                "Organize and manage access to your links on Arject using folders.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/link-folders",
+              href: "https://arject.co/help/article/link-folders",
             },
           },
           {
@@ -134,7 +134,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Redirect users to a specific page within your mobile application using deep links.",
               cta: "Learn more.",
-              href: "https://dub.co/docs/concepts/deep-links/quickstart",
+              href: "https://arject.co/docs/concepts/deep-links/quickstart",
             },
           },
         ],
@@ -154,7 +154,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Track how your link clicks are converting to signups and sales.",
               cta: "Learn more.",
-              href: "https://dub.co/docs/quickstart/server",
+              href: "https://arject.co/docs/quickstart/server",
             },
           },
           {
@@ -164,7 +164,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Run A/B tests to compare different short-link variations and identify what drives the highest conversions.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/ab-testing",
+              href: "https://arject.co/help/article/ab-testing",
             },
           },
           {
@@ -174,7 +174,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Get real-time insights into your customers' behavior and preferences.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/customer-insights",
+              href: "https://arject.co/help/article/customer-insights",
             },
           },
           {
@@ -184,7 +184,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Get real-time notifications when a link is clicked or a QR code is scanned using webhooks.",
               cta: "Learn more.",
-              href: "https://dub.co/docs/concepts/webhooks/introduction",
+              href: "https://arject.co/docs/concepts/webhooks/introduction",
             },
           },
         ],
@@ -202,7 +202,7 @@ export const getPricingPlanMainFeatures = (
             text: "Elevated API rate limits",
             tooltip: {
               title:
-                "Get access to elevated [API rate limits](https://dub.co/docs/api-reference/rate-limits) to build advanced integrations and automate your workflows.",
+                "Get access to elevated [API rate limits](https://arject.co/docs/api-reference/rate-limits) to build advanced integrations and automate your workflows.",
             },
           },
           {
@@ -250,7 +250,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Create custom click, lead, or sale-based rewards, tailored to each partner's needs.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/partner-rewards",
+              href: "https://arject.co/help/article/partner-rewards",
             },
           },
           {
@@ -260,7 +260,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Offer dual-sided incentives to your partners and the users they refer.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/dual-sided-incentives",
+              href: "https://arject.co/help/article/dual-sided-incentives",
             },
           },
           {
@@ -270,7 +270,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Drive partner engagement by creating performance and submission bounties for your partner program.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/program-bounties",
+              href: "https://arject.co/help/article/program-bounties",
             },
           },
           {
@@ -280,7 +280,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Get real-time insights into your partner program's performance and engagement.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/program-analytics",
+              href: "https://arject.co/help/article/program-analytics",
             },
           },
           {
@@ -288,9 +288,9 @@ export const getPricingPlanMainFeatures = (
             text: "AI landing page generator",
             tooltip: {
               title:
-                "Generate compelling landing pages using Dub AI to attract high-quality partners to join your program.",
+                "Generate compelling landing pages using Arject AI to attract high-quality partners to join your program.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/program-landing-page",
+              href: "https://arject.co/help/article/program-landing-page",
             },
           },
           {
@@ -300,7 +300,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Get real-time notifications when a link is clicked or a QR code is scanned using webhooks.",
               cta: "Learn more.",
-              href: "https://dub.co/docs/concepts/webhooks/introduction",
+              href: "https://arject.co/docs/concepts/webhooks/introduction",
             },
           },
           {
@@ -324,7 +324,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Create dynamic click, lead, or sale-based rewards with country and product-specific modifiers.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/partner-rewards",
+              href: "https://arject.co/help/article/partner-rewards",
             },
           },
           {
@@ -334,7 +334,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Send marketing and transactional emails to your partners to increase engagement and drive conversions.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/email-campaigns",
+              href: "https://arject.co/help/article/email-campaigns",
             },
           },
           {
@@ -352,7 +352,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Safeguard your partner program by automatically flagging, reviewing, and resolving suspicious activity.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/risk-monitoring",
+              href: "https://arject.co/help/article/risk-monitoring",
             },
           },
           {
@@ -362,7 +362,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Create an embedded referral dashboard directly in your app in just a few lines of code.",
               cta: "Learn more.",
-              href: "https://dub.co/docs/partners/embedded-referrals",
+              href: "https://arject.co/docs/partners/embedded-referrals",
             },
           },
           {
@@ -372,7 +372,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Reward partners for referring other partners to your affiliate program.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/partner-referrals",
+              href: "https://arject.co/help/article/partner-referrals",
             },
           },
           {
@@ -394,7 +394,7 @@ export const getPricingPlanMainFeatures = (
             text: "Volume discounts",
             tooltip: {
               title:
-                "Get access to volume discounts for [payout fees](https://dub.co/help/article/partner-payouts#payout-fees-and-timing) and [tracked events usage](https://dub.co/help/article/dub-analytics-limits).",
+                "Get access to volume discounts for [payout fees](https://arject.co/help/article/partner-payouts#payout-fees-and-timing) and [tracked events usage](https://arject.co/help/article/dub-analytics-limits).",
             },
           },
           {
@@ -412,7 +412,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Get featured in front of our network of 500,000+ total affiliates and receive 10x more applications.",
               cta: "Learn more.",
-              href: "https://dub.co/help/article/program-marketplace",
+              href: "https://arject.co/help/article/program-marketplace",
             },
           },
           {
@@ -422,7 +422,7 @@ export const getPricingPlanMainFeatures = (
               title:
                 "Enable single sign-on (SSO) for your entire organization using SAML.",
               cta: "Learn more.",
-              href: "https://dub.co/help/category/saml-sso",
+              href: "https://arject.co/help/category/saml-sso",
             },
           },
           {

@@ -45,7 +45,7 @@ function ImportPartnerStackModal({
       <div className="flex flex-col items-center justify-center space-y-3 border-b border-neutral-200 px-4 py-8 sm:px-16">
         <div className="flex items-center space-x-3 py-4">
           <img
-            src="https://assets.dub.co/misc/icons/partnerstack.svg"
+            src="https://assets.arject.co/misc/icons/partnerstack.svg"
             alt="PartnerStack logo"
             className="h-10 w-10 rounded-full"
           />
@@ -57,8 +57,8 @@ function ImportPartnerStackModal({
         </h3>
         <MarkdownDescription className="text-center text-sm text-neutral-500">
           [Migrate your existing PartnerStack
-          program](https://dub.co/help/article/migrating-from-partnerstack),
-          partners, and historical stats into Dub.
+          program](https://arject.co/help/article/migrating-from-partnerstack),
+          partners, and historical stats into Arject.
         </MarkdownDescription>
       </div>
 

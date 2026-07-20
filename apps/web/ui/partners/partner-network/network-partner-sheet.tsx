@@ -16,8 +16,8 @@ import {
   useRouterStuff,
 } from "@dub/ui";
 import { isWorkspaceBillingTrialActive } from "@dub/utils";
-import { EmailContent } from "app/app.dub.co/(dashboard)/[slug]/(ee)/program/partners/invite-email-preview";
-import { InviteNetworkPartnerSheet } from "app/app.dub.co/(dashboard)/[slug]/(ee)/program/partners/invite-network-partner-sheet";
+import { EmailContent } from "app/app.arject.co/(dashboard)/[slug]/(ee)/program/partners/invite-email-preview";
+import { InviteNetworkPartnerSheet } from "app/app.arject.co/(dashboard)/[slug]/(ee)/program/partners/invite-network-partner-sheet";
 import { useAction } from "next-safe-action/hooks";
 import Link from "next/link";
 import { usePathname } from "next/navigation";

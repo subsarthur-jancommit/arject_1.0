@@ -263,8 +263,8 @@ export const createProgram = async ({
           ? [
               sendEmail({
                 to: user.email!,
-                replyTo: "steven.tey@dub.co",
-                subject: "Welcome to your 14-day Dub trial",
+                replyTo: "steven.tey@arject.co",
+                subject: "Welcome to your 14-day Arject trial",
                 react: TrialStartedEmail({
                   email: user.email!,
                   plan: workspace.plan,
@@ -347,7 +347,7 @@ async function invitePartner({
       });
 
       await sendEmail({
-        subject: `${program.name} invited you to join Dub Partners`,
+        subject: `${program.name} invited you to join Arject Partners`,
         variant: "notifications",
         to: partner.email,
         replyTo: program.supportEmail || "noreply",

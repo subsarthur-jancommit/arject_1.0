@@ -70,7 +70,7 @@ function ImportTapfiliateModal({
       <div className="flex flex-col items-center justify-center space-y-3 border-b border-neutral-200 px-4 py-8 sm:px-16">
         <div className="flex items-center space-x-3 py-4">
           <img
-            src="https://assets.dub.co/misc/icons/tapfiliate.svg"
+            src="https://assets.arject.co/misc/icons/tapfiliate.svg"
             alt="Tapfiliate logo"
             className="h-10 w-10 rounded-full"
           />
@@ -80,8 +80,8 @@ function ImportTapfiliateModal({
         <h3 className="text-lg font-medium">Import your Tapfiliate program</h3>
         <MarkdownDescription className="text-center text-sm text-neutral-500">
           [Migrate your existing Tapfiliate
-          program](https://dub.co/help/article/migrating-from-tapfiliate),
-          partners, and historical stats into Dub in just a few clicks.
+          program](https://arject.co/help/article/migrating-from-tapfiliate),
+          partners, and historical stats into Arject in just a few clicks.
         </MarkdownDescription>
       </div>
 

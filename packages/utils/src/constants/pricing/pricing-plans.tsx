@@ -149,21 +149,21 @@ export const PLANS: PlanDetails[] = [
       yearly: 0,
     },
     limits: {
-      links: 25,
-      clicks: 1_000,
-      payouts: 0,
-      domains: 3,
-      tags: 5,
-      partnerTags: 0,
-      folders: 0,
-      groups: 0,
-      networkInvites: 0,
-      partners: 0,
-      users: 1,
-      ai: 10,
-      api: 60,
-      analyticsApi: 0, // analytics API is not available on the Free plan
-      retention: "30-day",
+      links: 500_000,
+      clicks: 5_000_000,
+      payouts: INFINITY_NUMBER,
+      domains: 250,
+      tags: INFINITY_NUMBER,
+      partnerTags: INFINITY_NUMBER,
+      folders: INFINITY_NUMBER,
+      groups: INFINITY_NUMBER,
+      networkInvites: 20,
+      partners: INFINITY_NUMBER,
+      users: 30,
+      ai: 1_000,
+      api: 3_000,
+      analyticsApi: 16,
+      retention: "Unlimited",
     },
   },
   {
@@ -222,7 +222,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Subject to fair use policy – you will be notified if you exceed the limit, which are high enough for frequent usage.",
           cta: "Learn more.",
-          href: "https://dub.co/blog/introducing-dub-ai",
+          href: "https://arject.co/blog/introducing-dub-ai",
         },
       },
       {
@@ -232,7 +232,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "All our paid plans come with a free .link custom domain, which helps improve click-through rates.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/free-dot-link-domain",
+          href: "https://arject.co/help/article/free-dot-link-domain",
         },
       },
       {
@@ -240,9 +240,9 @@ export const PLANS: PlanDetails[] = [
         text: "Link folders",
         tooltip: {
           title:
-            "Organize and manage access to your links on Dub using folders.",
+            "Organize and manage access to your links on Arject using folders.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/link-folders",
+          href: "https://arject.co/help/article/link-folders",
         },
       },
       {
@@ -252,7 +252,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Redirect users to a specific page within your mobile application using deep links.",
           cta: "Learn more.",
-          href: "https://dub.co/docs/concepts/deep-links/quickstart",
+          href: "https://arject.co/docs/concepts/deep-links/quickstart",
         },
       },
     ] as PlanFeature[],
@@ -315,7 +315,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Send payouts to your partners with 1-click (or automate it completely) – all across the world.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/partner-payouts",
+          href: "https://arject.co/help/article/partner-payouts",
         },
       },
       {
@@ -324,11 +324,11 @@ export const PLANS: PlanDetails[] = [
       },
       {
         id: "partners",
-        text: "Dub Partners",
+        text: "Arject Partners",
         tooltip: {
-          title: "Use Dub Partners to manage and pay out your affiliates.",
+          title: "Use Arject Partners to manage and pay out your affiliates.",
           cta: "Learn more.",
-          href: "https://dub.co/partners",
+          href: "https://arject.co/partners",
         },
       },
       {
@@ -338,7 +338,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Get real-time insights into your customers' behavior and preferences.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/customer-insights",
+          href: "https://arject.co/help/article/customer-insights",
         },
       },
       {
@@ -348,7 +348,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Get more data on your link clicks and QR code scans with a detailed, real-time stream of events in your workspace",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/real-time-events-stream",
+          href: "https://arject.co/help/article/real-time-events-stream",
         },
       },
       {
@@ -358,7 +358,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Get real-time notifications when a link is clicked or a QR code is scanned using webhooks.",
           cta: "Learn more.",
-          href: "https://dub.co/docs/concepts/webhooks/introduction",
+          href: "https://arject.co/docs/concepts/webhooks/introduction",
         },
       },
       {
@@ -436,7 +436,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Send payouts to your partners with 1-click (or automate it completely) – all across the world.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/partner-payouts",
+          href: "https://arject.co/help/article/partner-payouts",
         },
       },
       {
@@ -450,7 +450,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Create dynamic click, lead, or sale-based rewards with country and product-specific modifiers.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/partner-rewards",
+          href: "https://arject.co/help/article/partner-rewards",
         },
       },
       {
@@ -460,7 +460,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Create an embedded referral dashboard directly in your app in just a few lines of code.",
           cta: "Learn more.",
-          href: "https://dub.co/docs/partners/embedded-referrals",
+          href: "https://arject.co/docs/partners/embedded-referrals",
         },
       },
       {
@@ -478,7 +478,7 @@ export const PLANS: PlanDetails[] = [
           title:
             "Send marketing and transactional emails to your partners to increase engagement and drive conversions.",
           cta: "Learn more.",
-          href: "https://dub.co/help/article/email-campaigns",
+          href: "https://arject.co/help/article/email-campaigns",
         },
       },
       {

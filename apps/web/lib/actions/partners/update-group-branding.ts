@@ -122,14 +122,14 @@ export const updateGroupBrandingAction = authActionClient
         */
           ...(landerDataInput || applicationFormDataInput || unpublish
             ? [
-                revalidatePath(`/partners.dub.co/${program.slug}`),
-                revalidatePath(`/partners.dub.co/${program.slug}/apply`),
+                revalidatePath(`/partners.arject.co/${program.slug}`),
+                revalidatePath(`/partners.arject.co/${program.slug}/apply`),
                 revalidatePath(
-                  `/partners.dub.co/${program.slug}/apply/success`,
+                  `/partners.arject.co/${program.slug}/apply/success`,
                 ),
                 program.addedToMarketplaceAt &&
                   revalidatePath(
-                    `/partners.dub.co/marketplace/${program.slug}`,
+                    `/partners.arject.co/marketplace/${program.slug}`,
                   ),
               ]
             : []),

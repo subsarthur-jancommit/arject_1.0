@@ -31,7 +31,7 @@ export const GET = withWorkspace(
       });
     }
 
-    const domainsOnDub = await prisma.domain.findMany({
+    const domainsOnArject = await prisma.domain.findMany({
       where: {
         slug: {
           in: domains,
@@ -45,10 +45,10 @@ export const GET = withWorkspace(
 
     let response: z.infer<typeof DomainStatusSchema>[] = [];
 
-    // if all domains are already registered on Dub, return the status for all domains as false
-    if (domainsOnDub.length > 0) {
+    // if all domains are already registered on Arject, return the status for all domains as false
+    if (domainsOnArject.length > 0) {
       response = DomainStatusSchema.array().parse(
-        domainsOnDub.map(({ slug: domain }) => ({
+        domainsOnArject.map(({ slug: domain }) => ({
           domain,
           available: false,
           premium: null,
@@ -59,7 +59,7 @@ export const GET = withWorkspace(
     }
 
     domains = domains.filter(
-      (domain) => !domainsOnDub.some((d) => d.slug === domain),
+      (domain) => !domainsOnArject.some((d) => d.slug === domain),
     );
 
     if (domains.length > 0) {

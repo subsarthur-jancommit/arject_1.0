@@ -100,7 +100,7 @@ const STATUS_CONFIG: Record<
   },
   "has site": {
     suffix:
-      "is currently pointing to an existing website. Only proceed if you're sure you want to use this domain for short links on Dub.",
+      "is currently pointing to an existing website. Only proceed if you're sure you want to use this domain for short links on Arject.",
     icon: AlertCircleFill,
     className: "bg-blue-100 text-blue-800",
   },
@@ -379,7 +379,7 @@ export function AddEditDomainForm({
               </h2>
               <InfoTooltip
                 content={
-                  "Not sure which domain to use? [Check out our guide](https://dub.co/help/article/choosing-a-custom-domain)"
+                  "Not sure which domain to use? [Check out our guide](https://arject.co/help/article/choosing-a-custom-domain)"
                 }
               />
             </label>
@@ -579,7 +579,7 @@ export function AddEditDomainForm({
                                     }}
                                     customPreview={
                                       <QRCode
-                                        url="https://dub.co"
+                                        url="https://arject.co"
                                         fgColor="#000"
                                         logo={field.value || ""}
                                         scale={0.6}

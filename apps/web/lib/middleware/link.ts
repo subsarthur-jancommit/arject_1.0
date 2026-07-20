@@ -45,7 +45,7 @@ export async function LinkMiddleware(req: NextRequest, ev: NextFetchEvent) {
   }
 
   // encode the key to ascii
-  // links on Dub are case insensitive by default
+  // links on Arject are case insensitive by default
   let key = punyEncode(originalKey);
 
   if (!isCaseSensitiveDomain(domain)) {
@@ -167,7 +167,7 @@ export async function LinkMiddleware(req: NextRequest, ev: NextFetchEvent) {
     isSingularTrackingUrl(url) ||
     isAppsFlyerTrackingUrl(url);
 
-  // by default, we only index default dub domain links (e.g. dub.sh)
+  // by default, we only index default dub domain links (e.g. arject.co)
   // everything else is not indexed by default, unless the user has explicitly set it to be indexed
   const shouldIndex = isDubDomain(domain) || doIndex === true;
 

@@ -2,7 +2,7 @@ export const SSO_LOGIN_PROGRAMS = [
   {
     name: "Framer",
     slug: "framer",
-    logo: "https://assets.dub.co/companies/framer.svg",
+    logo: "https://assets.arject.co/companies/framer.svg",
     applyUrl: "https://www.framer.com/creators",
     oauth: {
       clientId: process.env.FRAMER_CLIENT_ID as string,
@@ -16,7 +16,7 @@ export const SSO_LOGIN_PROGRAMS = [
   {
     name: "Beehiiv",
     slug: "beehiiv",
-    logo: "https://assets.dub.co/companies/beehiiv.svg",
+    logo: "https://assets.arject.co/companies/beehiiv.svg",
     applyUrl: "https://www.beehiiv.com/partners",
     oauth: {
       clientId: process.env.BEEHIIV_CLIENT_ID as string,

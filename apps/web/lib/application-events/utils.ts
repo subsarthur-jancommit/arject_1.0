@@ -31,20 +31,20 @@ export const getApplicationSourceLabelTooltip = (
     };
   if (isMarketplaceReferralSource(referralSource))
     return {
-      label: "Dub Marketplace",
+      label: "Arject Marketplace",
       tooltip:
-        "This application came from your [Dub Program Marketplace](https://partners.dub.co/marketplace) listing",
+        "This application came from your [Arject Program Marketplace](https://partners.arject.co/marketplace) listing",
     };
   return {
     label: "Public application form",
     tooltip:
-      "This application came from your [public application form](https://app.dub.co/program/groups/default/branding?tab=application)",
+      "This application came from your [public application form](https://app.arject.co/program/groups/default/branding?tab=application)",
   };
 };
 
 export const getReferralSourceDisplayValue = (referralSource: string) => {
   if (referralSource === MARKETPLACE_REFERRAL_SOURCE)
-    return "Dub Program Marketplace";
+    return "Arject Program Marketplace";
   if (referralSource === "direct") return "Direct application";
   if (referralSource === "manual") return "Manual attribution";
   return referralSource;

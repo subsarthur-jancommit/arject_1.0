@@ -48,7 +48,7 @@ export const submitNetworkProfileAction = authPartnerActionClient.action(
 
     if (!isComplete) {
       throw new Error(
-        "Please complete your partner profile to submit your application: https://partners.dub.co/profile",
+        "Please complete your partner profile to submit your application: https://partners.arject.co/profile",
       );
     }
 
@@ -77,7 +77,7 @@ export const submitNetworkProfileAction = authPartnerActionClient.action(
     if (partner.email) {
       await sendEmail({
         to: partner.email,
-        subject: "Dub Partner Network application submitted",
+        subject: "Arject Partner Network application submitted",
         variant: "notifications",
         react: NetworkPartnerApplicationSubmitted({
           name: partner.name,

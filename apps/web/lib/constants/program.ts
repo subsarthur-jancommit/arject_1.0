@@ -10,32 +10,32 @@ export const PROGRAM_IMPORT_SOURCES = [
   {
     id: "rewardful",
     value: "Rewardful",
-    image: "https://assets.dub.co/misc/icons/rewardful.svg",
-    helpUrl: "https://dub.co/help/article/migrating-from-rewardful",
+    image: "https://assets.arject.co/misc/icons/rewardful.svg",
+    helpUrl: "https://arject.co/help/article/migrating-from-rewardful",
   },
   {
     id: "tolt",
     value: "Tolt",
-    image: "https://assets.dub.co/misc/icons/tolt.svg",
-    helpUrl: "https://dub.co/help/article/migrating-from-tolt",
+    image: "https://assets.arject.co/misc/icons/tolt.svg",
+    helpUrl: "https://arject.co/help/article/migrating-from-tolt",
   },
   {
     id: "partnerstack",
     value: "PartnerStack",
-    image: "https://assets.dub.co/misc/icons/partnerstack.svg",
-    helpUrl: "https://dub.co/help/article/migrating-from-partnerstack",
+    image: "https://assets.arject.co/misc/icons/partnerstack.svg",
+    helpUrl: "https://arject.co/help/article/migrating-from-partnerstack",
   },
   {
     id: "firstpromoter",
     value: "FirstPromoter",
-    image: "https://assets.dub.co/misc/icons/firstpromoter.svg",
-    helpUrl: "https://dub.co/help/article/migrating-from-firstpromoter",
+    image: "https://assets.arject.co/misc/icons/firstpromoter.svg",
+    helpUrl: "https://arject.co/help/article/migrating-from-firstpromoter",
   },
   {
     id: "tapfiliate",
     value: "Tapfiliate",
-    image: "https://assets.dub.co/misc/icons/tapfiliate.svg",
-    helpUrl: "https://dub.co/help/article/migrating-from-tapfiliate",
+    image: "https://assets.arject.co/misc/icons/tapfiliate.svg",
+    helpUrl: "https://arject.co/help/article/migrating-from-tapfiliate",
   },
 ] as const;
 

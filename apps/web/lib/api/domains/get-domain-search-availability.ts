@@ -2,17 +2,17 @@ import { searchDomainsAvailability } from "@/lib/dynadot/search-domains";
 import { prisma } from "@/lib/prisma";
 
 export async function getDomainSearchAvailability(domain: string) {
-  const domainOnDub = await prisma.domain.findUnique({
+  const domainOnArject = await prisma.domain.findUnique({
     where: {
       slug: domain,
       verified: true,
     },
   });
 
-  if (domainOnDub) {
+  if (domainOnArject) {
     return [
       {
-        domain: domainOnDub.slug,
+        domain: domainOnArject.slug,
         available: false,
         premium: false,
         prices: null,

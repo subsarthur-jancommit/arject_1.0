@@ -8,7 +8,7 @@ import { logAndRespond } from "../../utils";
 
 export const dynamic = "force-dynamic";
 
-// This route is used to remove partners from the demo embed (acme.dub.sh)
+// This route is used to remove partners from the demo embed (acme.arject.co)
 // Runs every hour (0 * * * *)
 export async function POST(req: Request) {
   try {
@@ -29,7 +29,7 @@ export async function POST(req: Request) {
           {
             partner: {
               email: {
-                endsWith: "@dub.co",
+                endsWith: "@arject.co",
               },
             },
           },

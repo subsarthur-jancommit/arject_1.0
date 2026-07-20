@@ -22,14 +22,14 @@ export function EmbeddedSupportChat() {
       <div className="flex shrink-0 items-center justify-between border-b border-neutral-100 bg-neutral-50 px-5 py-4">
         <div className="flex items-center gap-3">
           <img
-            src="https://assets.dub.co/misc/dub-avatar.svg"
-            alt="Dub Support"
+            src="https://assets.arject.co/misc/dub-avatar.svg"
+            alt="Arject Support"
             className="size-8 rounded-full"
             draggable={false}
           />
           <div>
             <p className="text-sm font-semibold text-neutral-900">
-              Dub Support
+              Arject Support
             </p>
             <p className="text-xs text-neutral-500">
               AI-powered · escalates to human when needed

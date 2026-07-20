@@ -56,8 +56,8 @@ export default function BannedPage() {
             "animate-slide-up-fade motion-reduce:animate-fade-in [--offset:5px] [animation-delay:300ms] [animation-duration:1s] [animation-fill-mode:both]",
           )}
         >
-          <ButtonLink variant="primary" href="https://app.dub.co/register">
-            Try Dub today
+          <ButtonLink variant="primary" href="https://app.arject.co/register">
+            Try Arject today
           </ButtonLink>
           <LearnMoreButton utmParams={UTM_PARAMS} />
         </div>

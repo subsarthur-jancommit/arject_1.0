@@ -47,14 +47,14 @@ const socials = [
 
 const navigation = {
   product: [
-    ...FEATURES_LIST.filter(({ title }) => title !== "Dub Integrations").map(
+    ...FEATURES_LIST.filter(({ title }) => title !== "Arject Integrations").map(
       ({ id, title, href }) => ({
         id,
         name: title,
         href,
       }),
     ),
-    { id: null, name: "Dub Enterprise", href: "/enterprise" },
+    { id: null, name: "Arject Enterprise", href: "/enterprise" },
   ],
   solutions: [
     { name: "Marketing attribution", href: "/analytics" },
@@ -68,7 +68,7 @@ const navigation = {
     { name: "Pricing", href: "/pricing" },
     {
       name: "Affiliates",
-      href: "https://partners.dub.co/dub",
+      href: "https://partners.arject.co/dub",
       target: "_blank",
     },
   ],
@@ -107,7 +107,7 @@ export function Footer({
   staticDomain?: string;
   className?: string;
 }) {
-  let { domain = "dub.co" } = useParams() as { domain: string };
+  let { domain = "arject.co" } = useParams() as { domain: string };
   if (staticDomain) {
     domain = staticDomain;
   }
@@ -135,7 +135,7 @@ export function Footer({
                 })}
                 className="block max-w-fit"
               >
-                <span className="sr-only">Dub Logo</span>
+                <span className="sr-only">Arject Logo</span>
                 <NavWordmark className="h-8 text-neutral-800" />
               </Link>
             </div>
@@ -356,7 +356,7 @@ export function Footer({
             className="flex sm:justify-center"
           >
             <Image
-              src="https://assets.dub.co/misc/soc2.svg"
+              src="https://assets.arject.co/misc/soc2.svg"
               alt="AICPA SOC 2 Type II Certified"
               width={63}
               height={32}
@@ -364,7 +364,7 @@ export function Footer({
             />
           </Link>
           <p className="text-xs text-neutral-500 sm:text-right">
-            © {new Date().getFullYear()} Dub Technologies, Inc.
+            © {new Date().getFullYear()} Arject Technologies, Inc.
           </p>
         </div>
       </footer>

@@ -10,8 +10,8 @@ const WIDTH = 1368;
 const HEIGHT = 994;
 
 const BACKGROUND_IMAGES = {
-  light: "https://assets.dub.co/misc/partner-earnings-share-light.jpg",
-  dark: "https://assets.dub.co/misc/partner-earnings-share-dark.jpg",
+  light: "https://assets.arject.co/misc/partner-earnings-share-light.jpg",
+  dark: "https://assets.arject.co/misc/partner-earnings-share-dark.jpg",
 };
 
 export const GET = withPartnerProfile(async ({ partner, searchParams }) => {

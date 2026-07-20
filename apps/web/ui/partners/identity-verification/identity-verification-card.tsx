@@ -46,7 +46,7 @@ export function IdentityVerificationCard() {
             style={{ "--r": "0.5%" } as CSSProperties}
           >
             <Image
-              src="https://assets.dub.co/misc/verified-badge-shield.png"
+              src="https://assets.arject.co/misc/verified-badge-shield.png"
               alt="Verified badge shield"
               width={128}
               height={128}

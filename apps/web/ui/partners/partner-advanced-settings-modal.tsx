@@ -146,7 +146,7 @@ function PartnerAdvancedSettingsModal({
                 <span className="rounded-md bg-neutral-200 px-1 py-0.5">
                   tenantId
                 </span>
-                <InfoTooltip content="The partner's [unique ID in your system](https://dub.co/docs/api-reference/partners/create#body-tenant-id). Useful for retrieving the partner's links, stats, and other relavant data later on." />
+                <InfoTooltip content="The partner's [unique ID in your system](https://arject.co/docs/api-reference/partners/create#body-tenant-id). Useful for retrieving the partner's links, stats, and other relavant data later on." />
               </div>
               <input
                 type="text"
@@ -208,7 +208,7 @@ function PartnerAdvancedSettingsModal({
                   <MarkdownDescription className="text-xs text-neutral-500">
                     When enabled, this partner will remain in their current
                     group and won't be subject to [group move
-                    rules](https://dub.co/help/article/partner-groups#group-move-rules).
+                    rules](https://arject.co/help/article/partner-groups#group-move-rules).
                   </MarkdownDescription>
                 </div>
               </div>
@@ -231,7 +231,7 @@ function PartnerAdvancedSettingsModal({
                   </h3>
                   <MarkdownDescription className="text-xs text-neutral-500">
                     Future [risk
-                    events](https://dub.co/help/article/risk-monitoring) won't
+                    events](https://arject.co/help/article/risk-monitoring) won't
                     be detected for this partner.
                   </MarkdownDescription>
                 </div>

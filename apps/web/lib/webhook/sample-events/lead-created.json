@@ -5,7 +5,7 @@
     "externalId": "cus_BH6tDUWc9n0Y2pf55tVbk1hc",
     "name": "Tiny Beige Badger",
     "email": "tiny.beige.badger@example.com",
-    "avatar": "https://api.dub.co/og/avatar/cus_BH6tDUWc9n0Y2pf55tVbk1hc",
+    "avatar": "https://api.arject.co/og/avatar/cus_BH6tDUWc9n0Y2pf55tVbk1hc",
     "createdAt": "2025-01-14T04:49:23.385Z"
   },
   "click": {
@@ -27,7 +27,7 @@
   },
   "link": {
     "id": "cm0lcuvtz000xcutmqw4a7wi3",
-    "domain": "dub.sh",
+    "domain": "arject.co",
     "key": "track-test",
     "url": "https://github.com/dubinc/dub",
     "trackConversion": true,
@@ -56,8 +56,8 @@
     "tags": [],
     "webhookIds": [],
     "comments": null,
-    "shortLink": "https://dub.sh/track-test",
-    "qrCode": "https://api.dub.co/qr?url=https://dub.sh/track-test?qr=1",
+    "shortLink": "https://arject.co/track-test",
+    "qrCode": "https://api.arject.co/qr?url=https://arject.co/track-test?qr=1",
     "utm_source": null,
     "utm_medium": null,
     "utm_campaign": null,

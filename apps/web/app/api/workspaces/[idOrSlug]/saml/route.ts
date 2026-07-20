@@ -33,7 +33,7 @@ export const GET = withWorkspace(
 
     const connections = await apiController.getConnections({
       tenant: workspace.id,
-      product: "Dub",
+      product: "Arject",
     });
 
     const response = {
@@ -41,7 +41,7 @@ export const GET = withWorkspace(
       issuer: samlAudience,
       acs:
         process.env.NODE_ENV === "production"
-          ? "https://api.dub.co/auth/saml/callback"
+          ? "https://api.arject.co/auth/saml/callback"
           : `${APP_DOMAIN_WITH_NGROK}/api/auth/saml/callback`,
     };
 
@@ -76,7 +76,7 @@ export const POST = withWorkspace(
       defaultRedirectUrl: `${process.env.NEXTAUTH_URL}/auth/saml`,
       redirectUrl: process.env.NEXTAUTH_URL as string,
       tenant: workspace.id,
-      product: "Dub",
+      product: "Arject",
     });
 
     await prisma.project.update({
@@ -106,7 +106,7 @@ export const DELETE = withWorkspace(
 
     const connections = await apiController.getConnections({
       tenant: workspace.id,
-      product: "Dub",
+      product: "Arject",
     });
 
     const connection = connections.find(

@@ -11,56 +11,56 @@ import * as z from "zod/v4";
 
 const EMPTY_STATE_CARDS = [
   {
-    logoSrc: "https://assets.dub.co/cms/logo-nvidia.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-nvidia.svg",
     programName: "Nvidia",
     name: "Noah Thompson",
     status: "New",
     statusClassName: "bg-blue-100 text-blue-700",
   },
   {
-    logoSrc: "https://assets.dub.co/cms/logo-openai.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-openai.svg",
     programName: "OpenAI",
     name: "Ava Robinson",
     status: "Qualified",
     statusClassName: "bg-violet-100 text-violet-700",
   },
   {
-    logoSrc: "https://assets.dub.co/cms/logo-google.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-google.svg",
     programName: "Google",
     name: "Sophie Carter",
     status: "New",
     statusClassName: "bg-blue-100 text-blue-700",
   },
   {
-    logoSrc: "https://assets.dub.co/cms/logo-microsoft.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-microsoft.svg",
     programName: "Microsoft",
     name: "Chloe Scott",
     status: "Closed won",
     statusClassName: "bg-green-100 text-green-700",
   },
   {
-    logoSrc: "https://assets.dub.co/cms/logo-meta.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-meta.svg",
     programName: "Meta",
     name: "Liam Johnson",
     status: "Qualified",
     statusClassName: "bg-violet-100 text-violet-700",
   },
   {
-    logoSrc: "https://assets.dub.co/cms/logo-slack.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-slack.svg",
     programName: "Slack",
     name: "Oliver Green",
     status: "New",
     statusClassName: "bg-blue-100 text-blue-700",
   },
   {
-    logoSrc: "https://assets.dub.co/cms/logo-netflix.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-netflix.svg",
     programName: "Netflix",
     name: "Ella Martinez",
     status: "Closed won",
     statusClassName: "bg-green-100 text-green-700",
   },
   {
-    logoSrc: "https://assets.dub.co/cms/logo-apple.svg",
+    logoSrc: "https://assets.arject.co/cms/logo-apple.svg",
     programName: "Apple",
     name: "Amelia Adams",
     status: "Qualified",
@@ -101,7 +101,7 @@ export function PartnerProfileSubmittedLeadsEmptyState() {
             ? "Submit leads and track their progress through the sales process."
             : "You can still earn from regular referrals using your links and codes."
         }
-        learnMoreHref="https://dub.co/help/article/submitted-referrals"
+        learnMoreHref="https://arject.co/help/article/submitted-referrals"
         addButton={
           submittedLeadsEnabled ? (
             <Button

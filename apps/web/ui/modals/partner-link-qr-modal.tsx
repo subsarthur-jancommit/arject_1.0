@@ -93,7 +93,7 @@ function PartnerLinkQRModalInner({
       {/* Header */}
       <div className="flex items-center gap-2">
         <h3 className="text-lg font-medium">QR Code</h3>
-        <InfoTooltip content="Set a custom QR code design to improve click-through rates. [Learn more.](https://dub.co/help/article/custom-qr-codes)" />
+        <InfoTooltip content="Set a custom QR code design to improve click-through rates. [Learn more.](https://arject.co/help/article/custom-qr-codes)" />
       </div>
 
       <QRCodeDesignFields

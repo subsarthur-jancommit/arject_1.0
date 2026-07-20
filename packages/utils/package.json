@@ -1,6 +1,6 @@
 {
   "name": "@dub/utils",
-  "description": "Utility functions and constants for Dub",
+  "description": "Utility functions and constants for Arject",
   "version": "0.1.64",
   "sideEffects": false,
   "main": "./dist/index.mjs",
@@ -41,7 +41,7 @@
     "tailwind-merge": "^2.4.0"
   },
   "author": "Steven Tey <stevensteel97@gmail.com>",
-  "homepage": "https://dub.co",
+  "homepage": "https://arject.co",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dubinc/dub.git"
@@ -51,7 +51,7 @@
   },
   "keywords": [
     "dub",
-    "dub.co",
+    "arject.co",
     "utils",
     "utility",
     "functions"

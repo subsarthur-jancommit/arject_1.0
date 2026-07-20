@@ -201,7 +201,7 @@ export const getPartnersQuerySchema = z
   })
   .extend(getPaginationQuerySchema({ pageSize: PARTNERS_MAX_PAGE_SIZE }));
 
-// Only Dub UI uses the following query parameters
+// Only Arject UI uses the following query parameters
 export const getPartnersQuerySchemaExtended = getPartnersQuerySchema.extend({
   status: z
     .enum(ProgramEnrollmentStatus)
@@ -377,18 +377,18 @@ export const PartnerProfileDetailsSchema = z.object({
 
 export const PartnerSchema = z
   .object({
-    id: z.string().describe("The partner's unique ID on Dub."),
+    id: z.string().describe("The partner's unique ID on Arject."),
     name: z.string().max(190).describe("The partner's full legal name."),
     username: z
       .string()
       .nullable()
-      .describe("The partner's unique username on Dub."),
+      .describe("The partner's unique username on Arject."),
     email: z
       .string()
       .max(190)
       .nullable()
       .describe(
-        "The partner's email address. Should be a unique value across Dub.",
+        "The partner's email address. Should be a unique value across Arject.",
       ),
     image: z.string().nullable().describe("The partner's avatar image."),
     description: z
@@ -409,10 +409,10 @@ export const PartnerSchema = z
       ),
     profileType: z
       .enum(PartnerProfileType)
-      .describe("The partner's profile type on Dub."),
+      .describe("The partner's profile type on Arject."),
     networkStatus: z
       .enum(PartnerNetworkStatus)
-      .describe("The partner's network status on Dub."),
+      .describe("The partner's network status on Arject."),
     defaultPayoutMethod: z
       .enum(PartnerPayoutMethod)
       .nullable()
@@ -450,7 +450,7 @@ export const PartnerSchema = z
       .describe("The partner's invoice settings."),
     createdAt: z
       .date()
-      .describe("The date when the partner was created on Dub."),
+      .describe("The date when the partner was created on Arject."),
     identityVerificationStatus: z
       .enum(IdentityVerificationStatus)
       .nullable()
@@ -657,7 +657,7 @@ export const createPartnerSchema = z.object({
     .trim()
     .max(190)
     .describe(
-      "The partner's email address. Partners will be able to claim their profile by signing up at `partners.dub.co` with this email.",
+      "The partner's email address. Partners will be able to claim their profile by signing up at `partners.arject.co` with this email.",
     ),
   username: z
     .string()
@@ -670,7 +670,7 @@ export const createPartnerSchema = z.object({
       },
     )
     .describe(
-      "The partner's unique username in your system (max 100 characters). This will be used to create a short link for the partner using your program's default domain. If not provided, Dub will try to generate a username from the partner's name or email.",
+      "The partner's unique username in your system (max 100 characters). This will be used to create a short link for the partner using your program's default domain. If not provided, Arject will try to generate a username from the partner's name or email.",
     ),
   image: z
     .string()
@@ -945,7 +945,7 @@ export const rejectPartnerSchema = z.object({
     .boolean()
     .optional()
     .describe(
-      "Whether to flag the partner for fraud review by the Dub team. Cannot be combined with `reapplicationTimeframe: instant`.",
+      "Whether to flag the partner for fraud review by the Arject team. Cannot be combined with `reapplicationTimeframe: instant`.",
     ),
   flagForFraudReason: z
     .string()

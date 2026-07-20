@@ -17,7 +17,7 @@ const products = [
         <DubLinksIcon className="size-2.5 text-orange-900" />
       </div>
     ),
-    title: "Dub Links",
+    title: "Arject Links",
     description: "Short links with superpowers for modern marketing teams.",
     href: "/links",
     color: "#f4950c",
@@ -30,7 +30,7 @@ const products = [
         <DubAnalyticsIcon className="size-2.5 text-green-900" />
       </div>
     ),
-    title: "Dub Analytics",
+    title: "Arject Analytics",
     description: "Powerful analytics delivered instantly.",
     href: "/analytics",
     color: "#36D78F",
@@ -45,7 +45,7 @@ const products = [
         <DubPartnersIcon className="size-2.5 text-violet-900" />
       </div>
     ),
-    title: "Dub Partners",
+    title: "Arject Partners",
     description: "Grow your revenue on auto-pilot with partnerships.",
     href: "/partners",
     color: "#818cf8",
@@ -56,13 +56,13 @@ const products = [
 
 const largeLinks = [
   {
-    title: "Dub Integrations",
+    title: "Arject Integrations",
     description: "Enhance your short links",
     href: "/integrations",
     graphic: (
       <div className="absolute -right-4 top-1/2 h-[180px] w-[240px] -translate-y-1/2 [mask-image:linear-gradient(90deg,black_50%,transparent_95%)] dark:opacity-80">
         <Image
-          src="https://assets.dub.co/misc/integrations-grid.png"
+          src="https://assets.arject.co/misc/integrations-grid.png"
           alt=""
           fill
         />
@@ -70,12 +70,12 @@ const largeLinks = [
     ),
   },
   {
-    title: "Dub API",
+    title: "Arject API",
     description: "Unlock further capabilities",
     href: "/docs/api-reference/introduction",
     graphic: (
       <div className="absolute -right-4 top-2.5 h-[180px] w-[240px] [mask-image:linear-gradient(90deg,black_50%,transparent_95%)] dark:opacity-60">
-        <Image src="https://assets.dub.co/misc/api-thumbnail.png" alt="" fill />
+        <Image src="https://assets.arject.co/misc/api-thumbnail.png" alt="" fill />
       </div>
     ),
   },

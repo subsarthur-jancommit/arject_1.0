@@ -25,7 +25,7 @@ function StablecoinPayoutModal({
           <div
             className="absolute inset-0 bg-cover bg-center"
             style={{
-              backgroundImage: `url(https://assets.dub.co/misc/stablecoin-payouts-modal-bg.jpg)`,
+              backgroundImage: `url(https://assets.arject.co/misc/stablecoin-payouts-modal-bg.jpg)`,
             }}
           />
           {/* Shimmer overlay */}
@@ -89,7 +89,7 @@ function StablecoinPayoutModal({
 
           <MarkdownDescription className="text-sm leading-5 text-neutral-600">
             With [stablecoin
-            payouts](https://dub.co/help/article/receiving-payouts#connecting-a-stablecoin-wallet),
+            payouts](https://arject.co/help/article/receiving-payouts#connecting-a-stablecoin-wallet),
             you can get paid USDC anywhere in the world in minutes – instead of
             waiting up to 15 business days with your bank account.
           </MarkdownDescription>

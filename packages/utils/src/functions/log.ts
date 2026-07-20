@@ -19,7 +19,7 @@ export const log = async ({
   console.log(message);
 
   if (process.env.VERCEL_ENV !== "production") {
-    console.log("Skipping log to Dub Slack in non-production environment.");
+    console.log("Skipping log to Arject Slack in non-production environment.");
     return;
   }
 
@@ -45,6 +45,6 @@ export const log = async ({
       }),
     });
   } catch (e) {
-    console.log(`Failed to log to Dub Slack. Error: ${e}`);
+    console.log(`Failed to log to Arject Slack. Error: ${e}`);
   }
 };

@@ -36,7 +36,7 @@ export const DomainSchema = z.object({
     .describe(
       "Provide context to your teammates in the link creation modal by showing them an example of a link to be shortened.",
     )
-    .meta({ example: "https://dub.co/help/article/dub-links" }),
+    .meta({ example: "https://arject.co/help/article/dub-links" }),
   expiredUrl: z
     .string()
     .nullable()
@@ -91,7 +91,7 @@ export const getDomainsQuerySchema = z
   .extend(getPaginationQuerySchema({ pageSize: DOMAINS_MAX_PAGE_SIZE }));
 
 export const getDomainsQuerySchemaExtended = getDomainsQuerySchema.extend({
-  // only Dub UI uses the following query parameters
+  // only Arject UI uses the following query parameters
   includeLink: booleanQuerySchema.default(false),
 });
 
@@ -139,7 +139,7 @@ export const createDomainBodySchema = z.object({
     .describe(
       "Provide context to your teammates in the link creation modal by showing them an example of a link to be shortened.",
     )
-    .meta({ example: "https://dub.co/help/article/dub-links" }),
+    .meta({ example: "https://arject.co/help/article/dub-links" }),
   logo: uploadedImageSchema.nullish().describe("The logo of the domain."),
   assetLinks: z
     .string()

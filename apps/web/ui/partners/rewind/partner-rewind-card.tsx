@@ -39,7 +39,7 @@ export function PartnerRewindCard() {
 
           <div className="relative flex flex-col gap-3 p-3">
             <img
-              src="https://assets.dub.co/misc/partner-rewind-2025/revenue.png"
+              src="https://assets.arject.co/misc/partner-rewind-2025/revenue.png"
               alt=""
               draggable={false}
               className="h-20 object-contain object-left"
@@ -47,10 +47,10 @@ export function PartnerRewindCard() {
 
             <div className="flex flex-col">
               <span className="text-content-emphasis line-clamp-1 text-sm font-semibold">
-                Dub Partner Rewind &rsquo;25
+                Arject Partner Rewind &rsquo;25
               </span>
               <p className="text-content-subtle line-clamp-2 text-xs">
-                See how you performed this year on Dub Partners!
+                See how you performed this year on Arject Partners!
               </p>
             </div>
 

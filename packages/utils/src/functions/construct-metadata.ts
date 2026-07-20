@@ -3,26 +3,26 @@ import { Metadata } from "next";
 export function constructMetadata({
   title,
   fullTitle,
-  description = "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
-  image = "https://assets.dub.co/thumbnail.jpg",
+  description = "Arject is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
+  image = "https://assets.arject.co/thumbnail.jpg",
   video,
   icons = [
     {
       rel: "apple-touch-icon",
       sizes: "32x32",
-      url: "https://assets.dub.co/favicons/apple-touch-icon.png",
+      url: "https://assets.arject.co/favicons/apple-touch-icon.png",
     },
     {
       rel: "icon",
       type: "image/png",
       sizes: "32x32",
-      url: "https://assets.dub.co/favicons/favicon-32x32.png",
+      url: "https://assets.arject.co/favicons/favicon-32x32.png",
     },
     {
       rel: "icon",
       type: "image/png",
       sizes: "16x16",
-      url: "https://assets.dub.co/favicons/favicon-16x16.png",
+      url: "https://assets.arject.co/favicons/favicon-16x16.png",
     },
   ],
   url,
@@ -44,7 +44,7 @@ export function constructMetadata({
   return {
     title:
       fullTitle ||
-      (title ? `${title} | Dub` : "Dub - The Modern Link Attribution Platform"),
+      (title ? `${title} | Arject` : "Arject - The Modern Link Attribution Platform"),
     description,
     openGraph: {
       title,
@@ -70,7 +70,7 @@ export function constructMetadata({
       creator: "@dubdotco",
     },
     icons,
-    metadataBase: new URL("https://dub.co"),
+    metadataBase: new URL("https://arject.co"),
     ...((url || canonicalUrl) && {
       alternates: {
         canonical: url || canonicalUrl,

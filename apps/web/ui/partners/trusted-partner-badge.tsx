@@ -1,7 +1,7 @@
 import { Tooltip } from "@dub/ui";
 import { cn } from "@dub/utils";
 
-const TRUSTED_BADGE_SRC = "https://assets.dub.co/icons/trusted-badge.svg";
+const TRUSTED_BADGE_SRC = "https://assets.arject.co/icons/trusted-badge.svg";
 
 export function TrustedPartnerBadge({
   variant = "overlay",
@@ -32,7 +32,7 @@ export function TrustedPartnerBadge({
               Trusted Partner
             </span>
             <span className="text-sm font-normal text-neutral-600">
-              This partner is a top-performer and trusted on the Dub Partner
+              This partner is a top-performer and trusted on the Arject Partner
               Network.
             </span>
           </div>

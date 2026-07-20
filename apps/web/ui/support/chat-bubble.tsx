@@ -45,13 +45,13 @@ export function SupportChatBubble() {
             <div className="flex shrink-0 items-center justify-between bg-neutral-900 px-4 py-3">
               <div className="flex items-center gap-2.5">
                 <img
-                  src="https://assets.dub.co/misc/dub-avatar.svg"
-                  alt="Dub Support"
+                  src="https://assets.arject.co/misc/dub-avatar.svg"
+                  alt="Arject Support"
                   className="size-7 rounded-full"
                   draggable={false}
                 />
                 <p className="text-sm font-semibold leading-none text-white">
-                  Dub Support
+                  Arject Support
                 </p>
               </div>
 

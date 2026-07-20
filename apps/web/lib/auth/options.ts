@@ -103,7 +103,7 @@ export const authOptions: NextAuthOptions = {
 
         sendEmail({
           to: identifier,
-          subject: "Your Dub Login Link",
+          subject: "Your Arject Login Link",
           react: LoginLink({ url, email: identifier }),
         });
       },
@@ -142,7 +142,7 @@ export const authOptions: NextAuthOptions = {
           where: { email: profile.email },
         });
 
-        // user is authorized but doesn't have a Dub account, create one for them
+        // user is authorized but doesn't have a Arject account, create one for them
         if (!existingUser) {
           existingUser = await prisma.user.create({
             data: {
@@ -216,7 +216,7 @@ export const authOptions: NextAuthOptions = {
           where: { email: userInfo.email },
         });
 
-        // user is authorized but doesn't have a Dub account, create one for them
+        // user is authorized but doesn't have a Arject account, create one for them
         if (!existingUser) {
           existingUser = await prisma.user.create({
             data: {
@@ -249,7 +249,7 @@ export const authOptions: NextAuthOptions = {
     // Sign in with email and password
     CredentialsProvider({
       id: "credentials",
-      name: "Dub.co",
+      name: "Arject.co",
       type: "credentials",
       credentials: {
         email: { type: "email" },
@@ -382,7 +382,7 @@ export const authOptions: NextAuthOptions = {
         sameSite: "lax",
         path: "/",
         // When working on localhost, the cookie domain must be omitted entirely (https://stackoverflow.com/a/1188145)
-        domain: VERCEL_DEPLOYMENT ? ".dub.co" : undefined,
+        domain: VERCEL_DEPLOYMENT ? ".arject.co" : undefined,
         secure: VERCEL_DEPLOYMENT,
       },
     },

@@ -138,15 +138,15 @@ function PlanChangeConfirmationModal({
     "- You will lose access to your partner program.",
     "- Your partner program will be deactivated and partners will be notified automatically.",
     "- Partner links will stop tracking new activity.",
-    `- Any [pending payouts](https://app.dub.co/${slug}/program/payouts?status=pending) must be communicated and settled directly with your partners.`,
+    `- Any [pending payouts](https://app.arject.co/${slug}/program/payouts?status=pending) must be communicated and settled directly with your partners.`,
   ].join("\n");
 
   const ADVANCED_DOWNGRADE_MARKDOWN = [
-    "- [Email campaigns](https://dub.co/help/article/email-campaigns) will be paused or canceled.",
-    "- [Messaging center](https://dub.co/help/article/messaging-partners) will be disabled.",
-    "- [Advanced reward conditions](https://dub.co/help/article/partner-rewards) will be removed.",
-    "- [Risk events](https://dub.co/help/article/risk-monitoring) will still be tracked, but you need to upgrade to view them.",
-    "- If you've set up the [Embedded Referral Dashboard](https://dub.co/docs/partners/embedded-referrals), it will no longer work.",
+    "- [Email campaigns](https://arject.co/help/article/email-campaigns) will be paused or canceled.",
+    "- [Messaging center](https://arject.co/help/article/messaging-partners) will be disabled.",
+    "- [Advanced reward conditions](https://arject.co/help/article/partner-rewards) will be removed.",
+    "- [Risk events](https://arject.co/help/article/risk-monitoring) will still be tracked, but you need to upgrade to view them.",
+    "- If you've set up the [Embedded Referral Dashboard](https://arject.co/docs/partners/embedded-referrals), it will no longer work.",
   ].join("\n");
 
   return (

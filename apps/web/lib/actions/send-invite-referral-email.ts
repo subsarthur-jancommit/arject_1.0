@@ -7,7 +7,7 @@ import { ratelimit } from "../upstash";
 import { emailSchema } from "../zod/schemas/auth";
 import { authActionClient } from "./safe-action";
 
-// send invite referral email for Dub Referrals (soon to be deprecated?)
+// send invite referral email for Arject Referrals (soon to be deprecated?)
 export const sendInviteReferralEmail = authActionClient
   .inputSchema(
     z.object({
@@ -34,11 +34,11 @@ export const sendInviteReferralEmail = authActionClient
 
     try {
       return await sendEmail({
-        subject: "You've been invited to start using Dub",
+        subject: "You've been invited to start using Arject",
         to: email,
         react: ReferralInvite({
           email,
-          url: `https://refer.dub.co/${workspace.slug}`,
+          url: `https://refer.arject.co/${workspace.slug}`,
           workspaceUser: ctx.user.name || null,
           workspaceUserEmail: ctx.user.email || null,
         }),

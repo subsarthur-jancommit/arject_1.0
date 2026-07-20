@@ -18,22 +18,22 @@ import {
 import { navItems, type NavItem, type NavTheme } from "./nav";
 
 const specialIcons: Record<string, ReactNode> = {
-  "Dub Links": (
+  "Arject Links": (
     <div className="flex size-5 items-center justify-center rounded bg-orange-400">
       <DubLinksIcon className="size-3 text-orange-900" />
     </div>
   ),
-  "Dub Partners": (
+  "Arject Partners": (
     <div className="flex size-5 items-center justify-center rounded bg-violet-400">
       <DubPartnersIcon className="size-3 text-violet-900" />
     </div>
   ),
-  "Dub Analytics": (
+  "Arject Analytics": (
     <div className="flex size-5 items-center justify-center rounded bg-green-400">
       <DubAnalyticsIcon className="size-3 text-green-900" />
     </div>
   ),
-  "Dub API": (
+  "Arject API": (
     <div className="flex size-5 items-center justify-center rounded bg-neutral-400">
       <DubApiIcon className="size-3 text-neutral-900" />
     </div>
@@ -49,7 +49,7 @@ export function NavMobile({
   staticDomain?: string;
   navItems?: NavItem[];
 }) {
-  let { domain = "dub.co" } = useParams() as { domain: string };
+  let { domain = "arject.co" } = useParams() as { domain: string };
   if (staticDomain) {
     domain = staticDomain;
   }
@@ -65,7 +65,7 @@ export function NavMobile({
   }, [open]);
 
   const { data: session, isLoading } = useSWR(
-    domain.endsWith("dub.co") && "/api/auth/session",
+    domain.endsWith("arject.co") && "/api/auth/session",
     fetcher,
     {
       dedupingInterval: 60000,
@@ -169,7 +169,7 @@ const MobileNavItem = ({
   childItems?: NavItemChildren;
   setOpen: (open: boolean) => void;
 }) => {
-  const { domain = "dub.co" } = useParams() as { domain: string };
+  const { domain = "arject.co" } = useParams() as { domain: string };
   const [expanded, setExpanded] = useState(false);
 
   if (childItems) {
@@ -247,7 +247,7 @@ const ChildItem = ({
   setOpen: (open: boolean) => void;
   size?: "normal" | "small";
 }) => {
-  const { domain = "dub.co" } = useParams() as { domain: string };
+  const { domain = "arject.co" } = useParams() as { domain: string };
 
   const SpecialIcon = specialIcons?.[title];
 

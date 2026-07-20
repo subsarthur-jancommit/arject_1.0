@@ -158,7 +158,7 @@ function ConversionTrackingPaywall() {
           className="group relative flex aspect-video w-full max-w-80 items-center justify-center overflow-hidden rounded-lg border border-neutral-200 bg-neutral-100"
         >
           <BlurImage
-            src="https://assets.dub.co/blog/conversion-analytics.png"
+            src="https://assets.arject.co/blog/conversion-analytics.png"
             alt="thumbnail"
             fill
             className="object-cover"
@@ -172,7 +172,7 @@ function ConversionTrackingPaywall() {
         </h2>
         <p className="mt-4 max-w-sm text-center text-sm text-neutral-500">
           Want to see how your clicks are converting to revenue? Upgrade to our
-          Business Plan and start tracking conversion events with Dub.{" "}
+          Business Plan and start tracking conversion events with Arject.{" "}
           <Link
             href="https://d.to/conversions"
             target="_blank"

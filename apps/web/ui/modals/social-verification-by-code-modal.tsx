@@ -41,7 +41,7 @@ const PLATFORM_INFO: Record<
         Add to your main description if it's in English. Otherwise, add the code
         to an existing English description, or create one first.{" "}
         <a
-          href="https://dub.co/help/article/partner-profile#youtube"
+          href="https://arject.co/help/article/partner-profile#youtube"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-content-emphasis underline transition-colors"
@@ -78,7 +78,7 @@ const PLATFORM_INFO: Record<
       "After creating the post, paste the post URL below and click verify.",
     getProfileUrl: (_handle, code) =>
       `https://www.linkedin.com/feed/?shareActive=true&text=${encodeURIComponent(
-        `I'm claiming my Dub profile on partners.dub.co 🤘\n\nEarn by partnering with world-class companies like Framer, Polymarket, Perplexity, and more.\n\nVerification: ${code}`,
+        `I'm claiming my Arject profile on partners.arject.co 🤘\n\nEarn by partnering with world-class companies like Framer, Polymarket, Perplexity, and more.\n\nVerification: ${code}`,
       )}`,
   },
 };

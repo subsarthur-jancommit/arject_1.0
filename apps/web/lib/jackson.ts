@@ -7,12 +7,12 @@ import type {
 import samlJackson from "@boxyhq/saml-jackson";
 import { APP_DOMAIN_WITH_NGROK } from "@dub/utils";
 
-export const samlAudience = "https://saml.dub.co";
+export const samlAudience = "https://saml.arject.co";
 
 const opts: JacksonOption = {
   externalUrl:
     process.env.NODE_ENV === "production"
-      ? "https://api.dub.co"
+      ? "https://api.arject.co"
       : APP_DOMAIN_WITH_NGROK,
   samlPath:
     process.env.NODE_ENV === "production"

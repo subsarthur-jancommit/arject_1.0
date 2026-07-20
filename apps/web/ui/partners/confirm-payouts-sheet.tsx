@@ -595,7 +595,7 @@ function ConfirmPayoutsSheetContent() {
                     <CircleArrowRight className="size-3.5 text-neutral-500" />
                   </div>
                 ),
-              tooltipContent: `Payouts that are processed externally via the \`payout.confirmed\` [webhook event](${`/${slug}/settings/webhooks`}). [Learn more about external payouts](http://dub.co/docs/partners/external-payouts).`,
+              tooltipContent: `Payouts that are processed externally via the \`payout.confirmed\` [webhook event](${`/${slug}/settings/webhooks`}). [Learn more about external payouts](http://arject.co/docs/partners/external-payouts).`,
             },
           ]
         : []),
@@ -1224,7 +1224,7 @@ function buildPayoutFeeTooltip({
 
   const directDebitSuggestion = isDirectDebit
     ? ""
-    : ` [Switch to Direct Debit](https://dub.co/help/article/how-to-set-up-bank-account) for ${isWithinWaiver ? "0% fees" : "a reduced fee"}.`;
+    : ` [Switch to Direct Debit](https://arject.co/help/article/how-to-set-up-bank-account) for ${isWithinWaiver ? "0% fees" : "a reduced fee"}.`;
 
   if (isWithinWaiver) {
     const effectiveFeePercentage = isDirectDebit

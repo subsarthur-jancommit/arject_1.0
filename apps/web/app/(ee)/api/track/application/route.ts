@@ -418,12 +418,12 @@ async function getRequestContext(
 
 // Identify the program slug from the URL
 // Supports:
-//   - https://partners.dub.co/{programSlug}
-//   - https://partners.dub.co/programs/{programSlug}/apply
-//   - https://partners.dub.co/marketplace/{programSlug}
-//   - https://dub.co/marketplace/{programSlug}
-//   - https://partners.dub.co/programs/marketplace/{programSlug} (legacy)
-//   - https://partners.dub.co/register (platform-level signup -> network program)
+//   - https://partners.arject.co/{programSlug}
+//   - https://partners.arject.co/programs/{programSlug}/apply
+//   - https://partners.arject.co/marketplace/{programSlug}
+//   - https://arject.co/marketplace/{programSlug}
+//   - https://partners.arject.co/programs/marketplace/{programSlug} (legacy)
+//   - https://partners.arject.co/register (platform-level signup -> network program)
 //
 // Marketplace list routes (no program slug):
 //   - /marketplace

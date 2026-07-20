@@ -5,10 +5,10 @@ import type PartnerRewardUpdated from "@dub/email/templates/partner-reward-updat
 import { Program, Reward, User } from "@prisma/client";
 
 const REWARD_ICONS: Record<RewardProps["event"], string> = {
-  click: "https://assets.dub.co/email-assets/icons/cursor-rays.png",
-  lead: "https://assets.dub.co/email-assets/icons/user-plus.png",
-  sale: "https://assets.dub.co/email-assets/icons/invoice-dollar.png",
-  referral: "https://assets.dub.co/email-assets/icons/nodes-4.png",
+  click: "https://assets.arject.co/email-assets/icons/cursor-rays.png",
+  lead: "https://assets.arject.co/email-assets/icons/user-plus.png",
+  sale: "https://assets.arject.co/email-assets/icons/invoice-dollar.png",
+  referral: "https://assets.arject.co/email-assets/icons/nodes-4.png",
 };
 
 interface NotifyPartnerRewardChangeParams {

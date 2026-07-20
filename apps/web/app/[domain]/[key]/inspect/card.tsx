@@ -40,7 +40,7 @@ export default function LinkInspectorCard({
         </div>
       </div>
       <Link
-        href={`https://dub.co/legal/abuse?link=${linkConstructor({
+        href={`https://arject.co/legal/abuse?link=${linkConstructor({
           domain,
           key,
         })}`}

@@ -131,7 +131,7 @@ function UpgradedModal({
               className="scrollbar-hide max-h-[calc(100vh-400px)] overflow-y-auto pb-6 text-left"
             >
               <h1 className="text-lg font-semibold text-neutral-900">
-                Dub {plan?.name} looks good on you!
+                Arject {plan?.name} looks good on you!
               </h1>
               <p className="mt-2 text-sm text-neutral-600">
                 Thank you for upgrading to the {plan?.name} plan. You now have
@@ -187,7 +187,7 @@ function UpgradedModal({
             <p className="mt-6 text-pretty text-center text-xs text-neutral-500">
               By claiming your .link domain, you agree to our{" "}
               <a
-                href="https://dub.co/help/article/free-dot-link-domain#terms-and-conditions"
+                href="https://arject.co/help/article/free-dot-link-domain#terms-and-conditions"
                 target="_blank"
                 className="underline transition-colors hover:text-neutral-700"
               >

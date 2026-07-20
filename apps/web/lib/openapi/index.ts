@@ -23,14 +23,14 @@ import { trackPaths } from "./track";
 export const document = createDocument({
   openapi: "3.0.3",
   info: {
-    title: "Dub API",
+    title: "Arject API",
     description:
-      "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
+      "Arject is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
     version: "0.0.1",
     contact: {
-      name: "Dub Support",
-      email: "support@dub.co",
-      url: "https://dub.co/support",
+      name: "Arject Support",
+      email: "support@arject.co",
+      url: "https://arject.co/support",
     },
     license: {
       name: "AGPL-3.0 license",
@@ -39,7 +39,7 @@ export const document = createDocument({
   },
   servers: [
     {
-      url: "https://api.dub.co",
+      url: "https://api.arject.co",
       description: "Production API",
     },
   ],

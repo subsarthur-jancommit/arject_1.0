@@ -68,8 +68,8 @@ export async function POST(req: Request) {
     if (isPartner) {
       await sendEmail({
         to: user.email,
-        replyTo: "steven.tey@dub.co",
-        subject: "Welcome to Dub Partners!",
+        replyTo: "steven.tey@arject.co",
+        subject: "Welcome to Arject Partners!",
         react: WelcomeEmailPartner({
           email: user.email,
           name: user.name,
@@ -88,8 +88,8 @@ export async function POST(req: Request) {
     ) {
       await sendEmail({
         to: user.email,
-        replyTo: "steven.tey@dub.co",
-        subject: "Welcome to Dub!",
+        replyTo: "steven.tey@arject.co",
+        subject: "Welcome to Arject!",
         react: WelcomeEmail({
           email: user.email,
           workspace: user.projects[0].project,

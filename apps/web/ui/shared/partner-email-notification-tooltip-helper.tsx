@@ -6,7 +6,7 @@ export const PartnerEmailNotificationTooltipHelper = ({
   text?: string;
 }) => {
   return (
-    <Tooltip content="Only partners who have previously created an account on [partners.dub.co](https://partners.dub.co) will receive an email notification.">
+    <Tooltip content="Only partners who have previously created an account on [partners.arject.co](https://partners.arject.co) will receive an email notification.">
       <span className="cursor-help underline decoration-dotted underline-offset-2">
         {text}
       </span>

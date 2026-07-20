@@ -132,7 +132,7 @@ export default function DomainCard({ props }: { props: DomainProps }) {
               <div className="flex items-center gap-1.5">
                 <Wordmark className="h-4" />
                 <span className="font-medium text-neutral-900">
-                  Provisioned by Dub
+                  Provisioned by Arject
                 </span>
               </div>
 
@@ -165,7 +165,7 @@ export default function DomainCard({ props }: { props: DomainProps }) {
             </div>
 
             <a
-              href="https://dub.co/help/article/free-dot-link-domain"
+              href="https://arject.co/help/article/free-dot-link-domain"
               target="_blank"
               className="text-neutral-500 underline transition-colors hover:text-neutral-800"
             >
@@ -307,7 +307,7 @@ export default function DomainCard({ props }: { props: DomainProps }) {
                     Good news! Your DNS records are set up correctly, but it can
                     take some time for them to propagate globally.{" "}
                     <Link
-                      href="https://dub.co/help/article/how-to-add-custom-domain#how-long-do-i-have-to-wait-for-my-domain-to-work"
+                      href="https://arject.co/help/article/how-to-add-custom-domain#how-long-do-i-have-to-wait-for-my-domain-to-work"
                       target="_blank"
                       className="underline transition-colors hover:text-green-800"
                     >

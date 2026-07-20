@@ -337,8 +337,8 @@ export async function updateWorkspacePlan({
               sendBatchEmail(
                 workspaceOwners.map((user) => ({
                   to: user.email as string,
-                  replyTo: "steven.tey@dub.co",
-                  subject: `Thank you for upgrading to Dub ${newPlan.name}!`,
+                  replyTo: "steven.tey@arject.co",
+                  subject: `Thank you for upgrading to Arject ${newPlan.name}!`,
                   react: UpgradeEmail({
                     name: user.name,
                     email: user.email as string,
